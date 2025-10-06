@@ -1,0 +1,285 @@
+{% extends "base.html" %}
+
+{% block title %}{{ course.title }} - شلبي فيرس{% endblock %}
+
+{% block content %}
+<!-- Course Header Section -->
+<section class="course-header">
+    <div class="container">
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb">
+            <a href="{{ url_for('home') }}"><i class="fas fa-home"></i> الرئيسية</a>
+            <span>/</span>
+            <a href="{{ url_for('programming.index') }}"><i class="fas fa-code"></i> البرمجة</a>
+            <span>/</span>
+            <span>{{ course.title }}</span>
+        </nav>
+
+        <!-- Course Info -->
+        <div class="course-info-grid">
+            <div class="course-main-info">
+                <div class="course-badge">
+                    <i class="fas fa-code"></i>
+                    <span>دورة برمجة</span>
+                </div>
+                <h1 class="course-title">{{ course.title }}</h1>
+                <p class="course-description">{{ course.description }}</p>
+                
+                <div class="course-meta">
+                    <div class="meta-item">
+                        <i class="fas fa-signal"></i>
+                        <span>{{ course.level }}</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-clock"></i>
+                        <span>{{ course.duration }} ساعة</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-tasks"></i>
+                        <span>{{ assignments|length }} درس</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-certificate"></i>
+                        <span>شهادة معتمدة</span>
+                    </div>
+                </div>
+
+                <div class="course-actions">
+                    <button class="btn-primary">
+                        <i class="fas fa-play"></i>
+                        ابدأ الدورة الآن
+                    </button>
+                    <button class="btn-secondary">
+                        <i class="fas fa-eye"></i>
+                        معاينة مجانية
+                    </button>
+                </div>
+            </div>
+
+            <div class="course-animation">
+                <div class="programming-terminal">
+                    <div class="terminal-header">
+                        <div class="terminal-controls">
+                            <span class="control close"></span>
+                            <span class="control minimize"></span>
+                            <span class="control maximize"></span>
+                        </div>
+                        <div class="terminal-title">Python Programming</div>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="code-line">
+                            <span class="prompt">$</span>
+                            <span class="command">python learn_programming.py</span>
+                        </div>
+                        <div class="code-line output">
+                            <span class="comment"># مرحباً بك في عالم البرمجة</span>
+                        </div>
+                        <div class="code-line">
+                            <span class="keyword">def</span> <span class="function">تعلم_البرمجة</span>():
+                        </div>
+                        <div class="code-line indent">
+                            <span class="string">"تعلم البرمجة خطوة بخطوة"</span>
+                        </div>
+                        <div class="code-line indent">
+                            <span class="keyword">return</span> <span class="string">"نجح! 🎉"</span>
+                        </div>
+                        <div class="code-line">
+                            <span class="prompt">></span>
+                            <span class="cursor">_</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Course Video Section -->
+<section class="course-video-section">
+    <div class="container">
+        <div class="video-content">
+            <div class="video-player">
+                <div class="video-placeholder">
+                    <i class="fas fa-play-circle"></i>
+                    <h3>مقدمة الدورة</h3>
+                    <p>شاهد هذا الفيديو لتتعرف على محتوى الدورة وما ستتعلمه</p>
+                    <button class="play-btn">
+                        <i class="fas fa-play"></i>
+                        تشغيل الفيديو
+                    </button>
+                </div>
+            </div>
+            
+            <div class="video-info">
+                <h3>ما ستتعلمه في هذه الدورة</h3>
+                <ul class="learning-objectives">
+                    <li><i class="fas fa-check"></i> أساسيات البرمجة بلغة Python</li>
+                    <li><i class="fas fa-check"></i> هياكل البيانات والخوارزميات</li>
+                    <li><i class="fas fa-check"></i> البرمجة الكائنية التوجه</li>
+                    <li><i class="fas fa-check"></i> بناء مشاريع عملية</li>
+                    <li><i class="fas fa-check"></i> حل المشاكل البرمجية</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Course Benefits Guide -->
+<section class="benefits-guide-section">
+    <div class="container">
+        <h2 class="section-title">
+            <i class="fas fa-lightbulb"></i>
+            كيف تحصل على أقصى استفادة من الدورة
+        </h2>
+        
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3>خطط لوقتك</h3>
+                <p>خصص 30-60 دقيقة يومياً للتعلم والممارسة</p>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>مارس البرمجة</h3>
+                <p>طبق ما تتعلمه فوراً من خلال التمارين العملية</p>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>شارك مع الآخرين</h3>
+                <p>انضم لمجتمع المتعلمين وشارك تجربتك</p>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-project-diagram"></i>
+                </div>
+                <h3>ابني مشاريع</h3>
+                <p>طبق معرفتك في مشاريع حقيقية لتعزيز فهمك</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Course Lessons Section -->
+<section class="lessons-section">
+    <div class="container">
+        <h2 class="section-title">
+            <i class="fas fa-list-ol"></i>
+            دروس الدورة
+        </h2>
+        
+        <div class="lessons-container">
+            {% for assignment in assignments %}
+            <div class="lesson-card">
+                <div class="lesson-header">
+                    <div class="lesson-number">{{ loop.index }}</div>
+                    <div class="lesson-info">
+                        <h3 class="lesson-title">{{ assignment.title }}</h3>
+                        <p class="lesson-description">{{ assignment.description }}</p>
+                    </div>
+                    <div class="lesson-meta">
+                        <span class="lesson-duration">
+                            <i class="fas fa-clock"></i>
+                            {{ assignment.estimated_time }} دقيقة
+                        </span>
+                        <span class="lesson-status">
+                            <i class="fas fa-lock"></i>
+                            مقفل
+                        </span>
+                    </div>
+                </div>
+                
+                <div class="lesson-content">
+                    <div class="lesson-objectives">
+                        <h4>أهداف الدرس:</h4>
+                        <ul>
+                            <li>فهم المفاهيم الأساسية</li>
+                            <li>تطبيق عملي للمعرفة</li>
+                            <li>حل التمارين المطلوبة</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="lesson-actions">
+                        <button class="btn-lesson" disabled>
+                            <i class="fas fa-play"></i>
+                            ابدأ الدرس
+                        </button>
+                        <button class="btn-preview">
+                            <i class="fas fa-eye"></i>
+                            معاينة
+                        </button>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Course Progress Section -->
+<section class="progress-section">
+    <div class="container">
+        <h2 class="section-title">
+            <i class="fas fa-chart-line"></i>
+            تقدمك في الدورة
+        </h2>
+        
+        <div class="progress-content">
+            <div class="progress-circle">
+                <div class="circle">
+                    <div class="progress-text">
+                        <span class="percentage">0%</span>
+                        <span class="label">مكتمل</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="progress-details">
+                <div class="detail-item">
+                    <i class="fas fa-tasks"></i>
+                    <span>الدروس المكتملة: 0 من {{ assignments|length }}</span>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-clock"></i>
+                    <span>الوقت المستغرق: 0 ساعة</span>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-trophy"></i>
+                    <span>النقاط المكتسبة: 0 نقطة</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="achievements">
+            <h3>الإنجازات</h3>
+            <div class="badges">
+                <div class="badge locked">
+                    <i class="fas fa-medal"></i>
+                    <span>أول خطوة</span>
+                </div>
+                <div class="badge locked">
+                    <i class="fas fa-code"></i>
+                    <span>مبرمج مبتدئ</span>
+                </div>
+                <div class="badge locked">
+                    <i class="fas fa-star"></i>
+                    <span>خبير الحلقات</span>
+                </div>
+                <div class="badge locked">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>خريج الدورة</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

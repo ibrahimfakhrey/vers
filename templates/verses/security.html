@@ -1,0 +1,1768 @@
+{% extends "base.html" %}
+
+{% block title %}بوابة الأمان{% endblock %}
+
+{% block content %}
+<div class="security-verse">
+    <!-- Hero Section -->
+    <section class="security-hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="breadcrumb">
+                        <a href="{{ url_for('home') }}">الرئيسية</a>
+                        <i class="fas fa-chevron-left"></i>
+                        <span>بوابة الأمان</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <i class="fas fa-shield-alt"></i>
+                        بوابة الأمان الرقمي
+                    </h1>
+                    <p class="hero-subtitle">تعلم كيفية حماية نفسك وبياناتك في العالم الرقمي من خلال أفضل الممارسات الأمنية</p>
+                    
+                    <div class="security-stats">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <div class="stat-info">
+                                <div class="stat-number">2.3M</div>
+                                <div class="stat-label">هجمة إلكترونية يومياً</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-lock"></i>
+                            </div>
+                            <div class="stat-info">
+                                <div class="stat-number">95%</div>
+                                <div class="stat-label">من الهجمات قابلة للمنع</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-info">
+                                <div class="stat-number">10K+</div>
+                                <div class="stat-label">شخص محمي</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-actions">
+                        <button class="btn-primary">ابدأ التعلم</button>
+                        <button class="btn-secondary">اختبر معلوماتك</button>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="security-shield">
+                        <div class="shield-core">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="protection-rings">
+                            <div class="ring ring-1"></div>
+                            <div class="ring ring-2"></div>
+                            <div class="ring ring-3"></div>
+                        </div>
+                        <div class="security-elements">
+                            <div class="element element-1">
+                                <i class="fas fa-lock"></i>
+                            </div>
+                            <div class="element element-2">
+                                <i class="fas fa-key"></i>
+                            </div>
+                            <div class="element element-3">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <div class="element element-4">
+                                <i class="fas fa-wifi"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Assessment -->
+    <section class="security-assessment">
+        <div class="container">
+            <div class="assessment-header">
+                <h2 class="section-title">
+                    <i class="fas fa-clipboard-check"></i>
+                    تقييم مستوى الأمان الشخصي
+                </h2>
+                <p class="section-subtitle">اكتشف نقاط القوة والضعف في أمانك الرقمي</p>
+            </div>
+            
+            <div class="assessment-container">
+                <div class="assessment-progress">
+                    <div class="progress-circle">
+                        <svg class="progress-ring" width="120" height="120">
+                            <circle class="progress-ring-circle" stroke="#006600" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                        </svg>
+                        <div class="progress-text">
+                            <span class="progress-percentage">0%</span>
+                            <span class="progress-label">مكتمل</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="assessment-content">
+                    <div class="question-container">
+                        <div class="question-header">
+                            <span class="question-number">السؤال 1 من 10</span>
+                            <div class="question-category">
+                                <i class="fas fa-key"></i>
+                                كلمات المرور
+                            </div>
+                        </div>
+                        
+                        <h3 class="question-text">هل تستخدم كلمة مرور مختلفة لكل حساب من حساباتك؟</h3>
+                        
+                        <div class="answer-options">
+                            <label class="answer-option">
+                                <input type="radio" name="q1" value="always">
+                                <span class="option-text">نعم، دائماً</span>
+                                <span class="option-score">+10</span>
+                            </label>
+                            <label class="answer-option">
+                                <input type="radio" name="q1" value="sometimes">
+                                <span class="option-text">أحياناً</span>
+                                <span class="option-score">+5</span>
+                            </label>
+                            <label class="answer-option">
+                                <input type="radio" name="q1" value="rarely">
+                                <span class="option-text">نادراً</span>
+                                <span class="option-score">+2</span>
+                            </label>
+                            <label class="answer-option">
+                                <input type="radio" name="q1" value="never">
+                                <span class="option-text">لا، أبداً</span>
+                                <span class="option-score">0</span>
+                            </label>
+                        </div>
+                        
+                        <div class="question-actions">
+                            <button class="btn-next" disabled>السؤال التالي</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Tips -->
+    <section class="security-tips">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-lightbulb"></i>
+                    نصائح الأمان الأساسية
+                </h2>
+                <p class="section-subtitle">تعلم أهم الممارسات لحماية نفسك في العالم الرقمي</p>
+            </div>
+            
+            <div class="tips-categories">
+                <button class="category-btn active" data-category="passwords">كلمات المرور</button>
+                <button class="category-btn" data-category="phishing">التصيد الإلكتروني</button>
+                <button class="category-btn" data-category="social">وسائل التواصل</button>
+                <button class="category-btn" data-category="devices">الأجهزة</button>
+                <button class="category-btn" data-category="browsing">التصفح الآمن</button>
+            </div>
+            
+            <div class="tips-content">
+                <div class="tips-grid active" data-category="passwords">
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-key"></i>
+                            </div>
+                            <div class="tip-priority high">
+                                <i class="fas fa-exclamation"></i>
+                                عالي الأهمية
+                            </div>
+                        </div>
+                        <h3 class="tip-title">استخدم كلمات مرور قوية</h3>
+                        <p class="tip-description">كلمة المرور القوية تحتوي على 12 حرف على الأقل وتشمل أحرف كبيرة وصغيرة وأرقام ورموز</p>
+                        <div class="tip-example">
+                            <strong>مثال جيد:</strong> MyP@ssw0rd2024!
+                        </div>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">مولد كلمات المرور</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="tip-priority high">
+                                <i class="fas fa-exclamation"></i>
+                                عالي الأهمية
+                            </div>
+                        </div>
+                        <h3 class="tip-title">فعل المصادقة الثنائية</h3>
+                        <p class="tip-description">أضف طبقة حماية إضافية لحساباتك باستخدام المصادقة الثنائية</p>
+                        <div class="tip-checklist">
+                            <div class="checklist-item">
+                                <i class="fas fa-check"></i>
+                                فعل 2FA في Gmail
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check"></i>
+                                فعل 2FA في Facebook
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check"></i>
+                                فعل 2FA في البنك
+                            </div>
+                        </div>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">دليل التفعيل</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="tip-priority medium">
+                                <i class="fas fa-minus"></i>
+                                متوسط الأهمية
+                            </div>
+                        </div>
+                        <h3 class="tip-title">استخدم مدير كلمات المرور</h3>
+                        <p class="tip-description">احفظ كلمات مرورك بأمان واستخدم كلمة مرور مختلفة لكل موقع</p>
+                        <div class="tip-recommendations">
+                            <div class="recommendation">
+                                <i class="fas fa-star"></i>
+                                <span>LastPass</span>
+                            </div>
+                            <div class="recommendation">
+                                <i class="fas fa-star"></i>
+                                <span>1Password</span>
+                            </div>
+                            <div class="recommendation">
+                                <i class="fas fa-star"></i>
+                                <span>Bitwarden</span>
+                            </div>
+                        </div>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">مقارنة الأدوات</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tips-grid" data-category="phishing">
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="tip-priority high">
+                                <i class="fas fa-exclamation"></i>
+                                عالي الأهمية
+                            </div>
+                        </div>
+                        <h3 class="tip-title">تعرف على رسائل التصيد</h3>
+                        <p class="tip-description">تعلم كيفية التعرف على الرسائل المشبوهة وتجنب الوقوع في فخ المحتالين</p>
+                        <div class="tip-warning-signs">
+                            <div class="warning-sign">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <span>طلب معلومات شخصية عبر البريد</span>
+                            </div>
+                            <div class="warning-sign">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <span>روابط مشبوهة أو مختصرة</span>
+                            </div>
+                            <div class="warning-sign">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <span>أخطاء إملائية ونحوية</span>
+                            </div>
+                        </div>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">اختبار التصيد</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tips-grid" data-category="social">
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="tip-priority medium">
+                                <i class="fas fa-minus"></i>
+                                متوسط الأهمية
+                            </div>
+                        </div>
+                        <h3 class="tip-title">راجع إعدادات الخصوصية</h3>
+                        <p class="tip-description">تأكد من أن معلوماتك الشخصية محمية في وسائل التواصل الاجتماعي</p>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">دليل الإعدادات</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tips-grid" data-category="devices">
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-laptop"></i>
+                            </div>
+                            <div class="tip-priority high">
+                                <i class="fas fa-exclamation"></i>
+                                عالي الأهمية
+                            </div>
+                        </div>
+                        <h3 class="tip-title">حدث أجهزتك باستمرار</h3>
+                        <p class="tip-description">التحديثات الأمنية ضرورية لحماية أجهزتك من الثغرات الجديدة</p>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">فحص التحديثات</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tips-grid" data-category="browsing">
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="tip-priority medium">
+                                <i class="fas fa-minus"></i>
+                                متوسط الأهمية
+                            </div>
+                        </div>
+                        <h3 class="tip-title">تصفح آمن</h3>
+                        <p class="tip-description">استخدم المواقع الآمنة (HTTPS) وتجنب تحميل البرامج من مصادر غير موثوقة</p>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">فحص الموقع</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Tools -->
+    <section class="security-tools">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-tools"></i>
+                    أدوات الأمان المجانية
+                </h2>
+                <p class="section-subtitle">استخدم هذه الأدوات لتحسين أمانك الرقمي</p>
+            </div>
+            
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3 class="tool-title">مولد كلمات المرور</h3>
+                    <p class="tool-description">أنشئ كلمات مرور قوية وآمنة</p>
+                    <div class="tool-interface">
+                        <div class="password-options">
+                            <label>
+                                <input type="checkbox" checked> أحرف كبيرة
+                            </label>
+                            <label>
+                                <input type="checkbox" checked> أحرف صغيرة
+                            </label>
+                            <label>
+                                <input type="checkbox" checked> أرقام
+                            </label>
+                            <label>
+                                <input type="checkbox" checked> رموز
+                            </label>
+                        </div>
+                        <div class="password-length">
+                            <label>طول كلمة المرور: <span id="lengthValue">12</span></label>
+                            <input type="range" id="lengthSlider" min="8" max="32" value="12">
+                        </div>
+                        <div class="generated-password">
+                            <input type="text" id="generatedPassword" readonly value="MyP@ssw0rd123!">
+                            <button class="btn-copy">
+                                <i class="fas fa-copy"></i>
+                            </button>
+                        </div>
+                        <button class="btn-generate">إنشاء كلمة مرور جديدة</button>
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="tool-title">فاحص قوة كلمة المرور</h3>
+                    <p class="tool-description">اختبر قوة كلمة المرور الخاصة بك</p>
+                    <div class="tool-interface">
+                        <div class="password-input">
+                            <input type="password" id="passwordCheck" placeholder="أدخل كلمة المرور">
+                            <button class="btn-toggle-password">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="strength-meter">
+                            <div class="strength-bar">
+                                <div class="strength-fill weak"></div>
+                            </div>
+                            <div class="strength-text">ضعيف</div>
+                        </div>
+                        <div class="strength-tips">
+                            <div class="tip-item incomplete">
+                                <i class="fas fa-times"></i>
+                                <span>12 حرف على الأقل</span>
+                            </div>
+                            <div class="tip-item incomplete">
+                                <i class="fas fa-times"></i>
+                                <span>أحرف كبيرة وصغيرة</span>
+                            </div>
+                            <div class="tip-item incomplete">
+                                <i class="fas fa-times"></i>
+                                <span>أرقام ورموز</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3 class="tool-title">فاحص الروابط المشبوهة</h3>
+                    <p class="tool-description">تحقق من أمان الروابط قبل النقر عليها</p>
+                    <div class="tool-interface">
+                        <div class="url-input">
+                            <input type="url" id="urlCheck" placeholder="أدخل الرابط هنا">
+                            <button class="btn-check-url">فحص</button>
+                        </div>
+                        <div class="url-result">
+                            <div class="result-status safe">
+                                <i class="fas fa-check-circle"></i>
+                                <span>الرابط آمن</span>
+                            </div>
+                            <div class="result-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-lock"></i>
+                                    <span>يستخدم HTTPS</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-certificate"></i>
+                                    <span>شهادة SSL صالحة</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security News -->
+    <section class="security-news">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-newspaper"></i>
+                    آخر أخبار الأمان
+                </h2>
+                <p class="section-subtitle">ابق على اطلاع بأحدث التهديدات والحلول الأمنية</p>
+            </div>
+            
+            <div class="news-grid">
+                <article class="news-card featured">
+                    <div class="news-image">
+                        <div class="news-category">تحديث أمني</div>
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title">ثغرة أمنية جديدة في متصفحات الويب</h3>
+                        <p class="news-excerpt">اكتشاف ثغرة أمنية خطيرة تؤثر على جميع المتصفحات الرئيسية. تعرف على كيفية حماية نفسك.</p>
+                        <div class="news-meta">
+                            <span class="news-date">منذ يومين</span>
+                            <span class="news-priority high">عالي الأهمية</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="news-card">
+                    <div class="news-content">
+                        <h3 class="news-title">نصائح لحماية الأطفال على الإنترنت</h3>
+                        <p class="news-excerpt">دليل شامل للآباء حول كيفية حماية أطفالهم من مخاطر الإنترنت.</p>
+                        <div class="news-meta">
+                            <span class="news-date">منذ 3 أيام</span>
+                            <span class="news-priority medium">متوسط الأهمية</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="news-card">
+                    <div class="news-content">
+                        <h3 class="news-title">تحديث أمني مهم لنظام iOS</h3>
+                        <p class="news-excerpt">آبل تصدر تحديث أمني عاجل لإصلاح ثغرات خطيرة في نظام iOS.</p>
+                        <div class="news-meta">
+                            <span class="news-date">منذ أسبوع</span>
+                            <span class="news-priority high">عالي الأهمية</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+</div>
+
+<style>
+.security-verse {
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+.security-hero {
+    background: linear-gradient(135deg, #006600, #00b300);
+    color: white;
+    padding: 4rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.security-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="hexagon" width="20" height="20" patternUnits="userSpaceOnUse"><polygon points="10,2 18,7 18,13 10,18 2,13 2,7" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23hexagon)"/></svg>');
+    opacity: 0.3;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.breadcrumb {
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+}
+
+.breadcrumb a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: white;
+}
+
+.breadcrumb i {
+    margin: 0 0.5rem;
+    font-size: 0.8rem;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+.security-stats {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-icon {
+    font-size: 2rem;
+    color: #ffeb3b;
+}
+
+.stat-number {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: white;
+    color: #006600;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: #006600;
+}
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.security-shield {
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+
+.shield-core {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 4rem;
+    color: white;
+    animation: shieldPulse 3s infinite;
+}
+
+.protection-rings {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.ring {
+    position: absolute;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    animation: ringRotate 10s linear infinite;
+}
+
+.ring-1 {
+    width: 80%;
+    height: 80%;
+    top: 10%;
+    left: 10%;
+    animation-duration: 8s;
+}
+
+.ring-2 {
+    width: 60%;
+    height: 60%;
+    top: 20%;
+    left: 20%;
+    animation-duration: 12s;
+    animation-direction: reverse;
+}
+
+.ring-3 {
+    width: 40%;
+    height: 40%;
+    top: 30%;
+    left: 30%;
+    animation-duration: 6s;
+}
+
+.security-elements {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.element {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    animation: elementFloat 4s infinite;
+}
+
+.element-1 {
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    animation-delay: 0s;
+}
+
+.element-2 {
+    right: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    animation-delay: 1s;
+}
+
+.element-3 {
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    animation-delay: 2s;
+}
+
+.element-4 {
+    left: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    animation-delay: 3s;
+}
+
+@keyframes shieldPulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.1); }
+}
+
+@keyframes ringRotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes elementFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.security-assessment {
+    padding: 4rem 0;
+    background: white;
+}
+
+.assessment-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.assessment-container {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.assessment-progress {
+    position: sticky;
+    top: 2rem;
+}
+
+.progress-circle {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.progress-ring {
+    transform: rotate(-90deg);
+}
+
+.progress-ring-circle {
+    stroke-dasharray: 326.73;
+    stroke-dashoffset: 326.73;
+    transition: stroke-dashoffset 0.5s ease;
+}
+
+.progress-text {
+    position: absolute;
+    text-align: center;
+}
+
+.progress-percentage {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #006600;
+}
+
+.progress-label {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.question-container {
+    background: #f8f9fa;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.question-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.question-number {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.question-category {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #e8f5e8;
+    color: #006600;
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.question-text {
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+}
+
+.answer-options {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.answer-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    border: 2px solid #e0e0e0;
+    border-radius: 15px;
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.answer-option:hover {
+    border-color: #006600;
+    box-shadow: 0 5px 15px rgba(0, 102, 0, 0.1);
+}
+
+.answer-option input[type="radio"] {
+    margin-left: 1rem;
+}
+
+.option-text {
+    flex: 1;
+    font-weight: 500;
+}
+
+.option-score {
+    background: #e8f5e8;
+    color: #006600;
+    padding: 0.3rem 0.8rem;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.question-actions {
+    text-align: center;
+}
+
+.btn-next {
+    background: #006600;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-next:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.btn-next:not(:disabled):hover {
+    background: #004d00;
+    transform: translateY(-2px);
+}
+
+.security-tips {
+    padding: 4rem 0;
+    background: #f8f9fa;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.tips-categories {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.category-btn {
+    padding: 0.8rem 1.5rem;
+    border: 2px solid #006600;
+    background: transparent;
+    color: #006600;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.category-btn.active,
+.category-btn:hover {
+    background: #006600;
+    color: white;
+}
+
+.tips-content {
+    position: relative;
+}
+
+.tips-grid {
+    display: none;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.tips-grid.active {
+    display: grid;
+}
+
+.tip-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 102, 0, 0.15);
+}
+
+.tip-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.tip-icon {
+    font-size: 2.5rem;
+    color: #006600;
+}
+
+.tip-priority {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.tip-priority.high {
+    background: #ffebee;
+    color: #f44336;
+}
+
+.tip-priority.medium {
+    background: #fff3e0;
+    color: #ff9800;
+}
+
+.tip-title {
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.tip-description {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.tip-example {
+    background: #e8f5e8;
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.tip-checklist {
+    margin-bottom: 1.5rem;
+}
+
+.checklist-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    color: #666;
+}
+
+.checklist-item i {
+    color: #006600;
+}
+
+.tip-recommendations {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.recommendation {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #f0f0f0;
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+    font-size: 0.9rem;
+}
+
+.recommendation i {
+    color: #ffc107;
+}
+
+.tip-warning-signs {
+    margin-bottom: 1.5rem;
+}
+
+.warning-sign {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    color: #f44336;
+    font-size: 0.9rem;
+}
+
+.tip-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-tip-action, .btn-tip-learn {
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    font-size: 0.9rem;
+}
+
+.btn-tip-action {
+    background: #006600;
+    color: white;
+    flex: 1;
+}
+
+.btn-tip-action:hover {
+    background: #004d00;
+    transform: translateY(-2px);
+}
+
+.btn-tip-learn {
+    background: transparent;
+    color: #006600;
+    border: 2px solid #006600;
+}
+
+.btn-tip-learn:hover {
+    background: #006600;
+    color: white;
+}
+
+.security-tools {
+    padding: 4rem 0;
+    background: white;
+}
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+}
+
+.tool-card {
+    background: #f8f9fa;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.tool-icon {
+    font-size: 3rem;
+    color: #006600;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.tool-title {
+    font-size: 1.3rem;
+    color: #333;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.tool-description {
+    color: #666;
+    text-align: center;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+}
+
+.tool-interface {
+    background: white;
+    border-radius: 15px;
+    padding: 1.5rem;
+}
+
+.password-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.password-options label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.password-length {
+    margin-bottom: 1rem;
+}
+
+.password-length label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+#lengthSlider {
+    width: 100%;
+}
+
+.generated-password {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+#generatedPassword {
+    flex: 1;
+    padding: 0.8rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-family: monospace;
+    font-size: 1rem;
+}
+
+.btn-copy {
+    background: #006600;
+    color: white;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn-generate {
+    background: #006600;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    width: 100%;
+}
+
+.password-input {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+#passwordCheck {
+    flex: 1;
+    padding: 0.8rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+}
+
+.btn-toggle-password {
+    background: #f0f0f0;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.strength-meter {
+    margin-bottom: 1rem;
+}
+
+.strength-bar {
+    height: 8px;
+    background: #f0f0f0;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 0.5rem;
+}
+
+.strength-fill {
+    height: 100%;
+    transition: width 0.3s ease;
+}
+
+.strength-fill.weak {
+    width: 25%;
+    background: #f44336;
+}
+
+.strength-fill.medium {
+    width: 50%;
+    background: #ff9800;
+}
+
+.strength-fill.strong {
+    width: 75%;
+    background: #4caf50;
+}
+
+.strength-fill.very-strong {
+    width: 100%;
+    background: #006600;
+}
+
+.strength-text {
+    font-weight: 600;
+    text-align: center;
+}
+
+.strength-tips {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.tip-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.tip-item.incomplete {
+    color: #f44336;
+}
+
+.tip-item.complete {
+    color: #4caf50;
+}
+
+.url-input {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+#urlCheck {
+    flex: 1;
+    padding: 0.8rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+}
+
+.btn-check-url {
+    background: #006600;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.url-result {
+    display: none;
+}
+
+.url-result.show {
+    display: block;
+}
+
+.result-status {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.result-status.safe {
+    color: #4caf50;
+}
+
+.result-status.danger {
+    color: #f44336;
+}
+
+.result-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.detail-item i {
+    color: #4caf50;
+}
+
+.security-news {
+    padding: 4rem 0;
+    background: #f8f9fa;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 2rem;
+}
+
+.news-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.news-card.featured {
+    grid-row: span 2;
+}
+
+.news-image {
+    height: 200px;
+    background: linear-gradient(135deg, #006600, #00b300);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.news-card.featured .news-image {
+    height: 250px;
+}
+
+.news-category {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.news-content {
+    padding: 2rem;
+}
+
+.news-title {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.news-card.featured .news-title {
+    font-size: 1.4rem;
+}
+
+.news-excerpt {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.news-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.news-date {
+    color: #999;
+}
+
+.news-priority {
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.news-priority.high {
+    background: #ffebee;
+    color: #f44336;
+}
+
+.news-priority.medium {
+    background: #fff3e0;
+    color: #ff9800;
+}
+
+@media (max-width: 768px) {
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+        justify-content: center;
+    }
+    
+    .security-stats {
+        justify-content: center;
+    }
+    
+    .stat-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .security-shield {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .shield-core {
+        font-size: 3rem;
+    }
+    
+    .assessment-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .tips-categories {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Category filter functionality
+    const categoryBtns = document.querySelectorAll('.category-btn');
+    const tipsGrids = document.querySelectorAll('.tips-grid');
+    
+    categoryBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            // Remove active class from all buttons
+            categoryBtns.forEach(b => b.classList.remove('active'));
+            // Add active class to clicked button
+            btn.classList.add('active');
+            
+            // Hide all grids
+            tipsGrids.forEach(grid => grid.classList.remove('active'));
+            
+            // Show corresponding grid
+            const category = btn.dataset.category;
+            const targetGrid = document.querySelector(`[data-category="${category}"]`);
+            if (targetGrid) {
+                targetGrid.classList.add('active');
+            }
+        });
+    });
+    
+    // Assessment functionality
+    const answerOptions = document.querySelectorAll('.answer-option input[type="radio"]');
+    const nextBtn = document.querySelector('.btn-next');
+    
+    answerOptions.forEach(option => {
+        option.addEventListener('change', () => {
+            nextBtn.disabled = false;
+        });
+    });
+    
+    // Password generator
+    const generateBtn = document.querySelector('.btn-generate');
+    const passwordField = document.getElementById('generatedPassword');
+    const lengthSlider = document.getElementById('lengthSlider');
+    const lengthValue = document.getElementById('lengthValue');
+    
+    if (generateBtn && passwordField) {
+        generateBtn.addEventListener('click', generatePassword);
+        
+        lengthSlider.addEventListener('input', () => {
+            lengthValue.textContent = lengthSlider.value;
+        });
+    }
+    
+    function generatePassword() {
+        const length = parseInt(lengthSlider.value);
+        const uppercase = document.querySelector('input[type="checkbox"]:nth-of-type(1)').checked;
+        const lowercase = document.querySelector('input[type="checkbox"]:nth-of-type(2)').checked;
+        const numbers = document.querySelector('input[type="checkbox"]:nth-of-type(3)').checked;
+        const symbols = document.querySelector('input[type="checkbox"]:nth-of-type(4)').checked;
+        
+        let charset = '';
+        if (uppercase) charset += 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+        if (lowercase) charset += 'abcdefghijklmnopqrstuvwxyz';
+        if (numbers) charset += '0123456789';
+        if (symbols) charset += '!@#$%^&*()_+-=[]{}|;:,.<>?';
+        
+        let password = '';
+        for (let i = 0; i < length; i++) {
+            password += charset.charAt(Math.floor(Math.random() * charset.length));
+        }
+        
+        passwordField.value = password;
+    }
+    
+    // Copy password functionality
+    const copyBtn = document.querySelector('.btn-copy');
+    if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+            passwordField.select();
+            document.execCommand('copy');
+            
+            // Show feedback
+            const originalIcon = copyBtn.innerHTML;
+            copyBtn.innerHTML = '<i class="fas fa-check"></i>';
+            setTimeout(() => {
+                copyBtn.innerHTML = originalIcon;
+            }, 2000);
+        });
+    }
+    
+    // Password strength checker
+    const passwordCheck = document.getElementById('passwordCheck');
+    if (passwordCheck) {
+        passwordCheck.addEventListener('input', checkPasswordStrength);
+    }
+    
+    function checkPasswordStrength() {
+        const password = passwordCheck.value;
+        const strengthFill = document.querySelector('.strength-fill');
+        const strengthText = document.querySelector('.strength-text');
+        const tipItems = document.querySelectorAll('.tip-item');
+        
+        let score = 0;
+        let strength = 'ضعيف';
+        let className = 'weak';
+        
+        // Check length
+        if (password.length >= 12) {
+            score += 25;
+            tipItems[0].classList.remove('incomplete');
+            tipItems[0].classList.add('complete');
+            tipItems[0].querySelector('i').className = 'fas fa-check';
+        } else {
+            tipItems[0].classList.remove('complete');
+            tipItems[0].classList.add('incomplete');
+            tipItems[0].querySelector('i').className = 'fas fa-times';
+        }
+        
+        // Check case mix
+        if (/[a-z]/.test(password) && /[A-Z]/.test(password)) {
+            score += 25;
+            tipItems[1].classList.remove('incomplete');
+            tipItems[1].classList.add('complete');
+            tipItems[1].querySelector('i').className = 'fas fa-check';
+        } else {
+            tipItems[1].classList.remove('complete');
+            tipItems[1].classList.add('incomplete');
+            tipItems[1].querySelector('i').className = 'fas fa-times';
+        }
+        
+        // Check numbers and symbols
+        if (/[0-9]/.test(password) && /[^a-zA-Z0-9]/.test(password)) {
+            score += 25;
+            tipItems[2].classList.remove('incomplete');
+            tipItems[2].classList.add('complete');
+            tipItems[2].querySelector('i').className = 'fas fa-check';
+        } else {
+            tipItems[2].classList.remove('complete');
+            tipItems[2].classList.add('incomplete');
+            tipItems[2].querySelector('i').className = 'fas fa-times';
+        }
+        
+        // Additional complexity
+        if (password.length >= 16 && /[^a-zA-Z0-9]/.test(password)) {
+            score += 25;
+        }
+        
+        if (score >= 75) {
+            strength = 'قوي جداً';
+            className = 'very-strong';
+        } else if (score >= 50) {
+            strength = 'قوي';
+            className = 'strong';
+        } else if (score >= 25) {
+            strength = 'متوسط';
+            className = 'medium';
+        }
+        
+        strengthFill.className = `strength-fill ${className}`;
+        strengthText.textContent = strength;
+    }
+    
+    // URL checker
+    const checkUrlBtn = document.querySelector('.btn-check-url');
+    const urlInput = document.getElementById('urlCheck');
+    const urlResult = document.querySelector('.url-result');
+    
+    if (checkUrlBtn) {
+        checkUrlBtn.addEventListener('click', () => {
+            const url = urlInput.value;
+            if (url) {
+                // Simulate URL checking
+                setTimeout(() => {
+                    urlResult.classList.add('show');
+                }, 1000);
+            }
+        });
+    }
+    
+    // Toggle password visibility
+    const togglePasswordBtn = document.querySelector('.btn-toggle-password');
+    if (togglePasswordBtn) {
+        togglePasswordBtn.addEventListener('click', () => {
+            const type = passwordCheck.type === 'password' ? 'text' : 'password';
+            passwordCheck.type = type;
+            
+            const icon = togglePasswordBtn.querySelector('i');
+            icon.className = type === 'password' ? 'fas fa-eye' : 'fas fa-eye-slash';
+        });
+    }
+});
+</script>
+{% endblock %}

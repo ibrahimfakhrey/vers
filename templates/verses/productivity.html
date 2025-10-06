@@ -1,0 +1,2332 @@
+{% extends "base.html" %}
+
+{% block title %}بوابة الإنتاجية{% endblock %}
+
+{% block content %}
+<div class="productivity-verse">
+    <!-- Hero Section -->
+    <section class="productivity-hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="breadcrumb">
+                        <a href="{{ url_for('home') }}">الرئيسية</a>
+                        <i class="fas fa-chevron-left"></i>
+                        <span>بوابة الإنتاجية</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <i class="fas fa-bolt"></i>
+                        بوابة الإنتاجية والتطوير الذاتي
+                    </h1>
+                    <p class="hero-subtitle">اكتشف أسرار الإنتاجية وطور عاداتك اليومية لتحقيق أهدافك بكفاءة أكبر</p>
+                    
+                    <div class="productivity-stats">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="stat-info">
+                                <div class="stat-number">2.5</div>
+                                <div class="stat-label">ساعة توفير يومياً</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="stat-info">
+                                <div class="stat-number">300%</div>
+                                <div class="stat-label">زيادة في الإنتاجية</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-info">
+                                <div class="stat-number">15K+</div>
+                                <div class="stat-label">شخص محفز</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-actions">
+                        <button class="btn-primary">ابدأ رحلتك</button>
+                        <button class="btn-secondary">تتبع عاداتك</button>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="productivity-engine">
+                        <div class="engine-core">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="energy-rings">
+                            <div class="ring ring-1"></div>
+                            <div class="ring ring-2"></div>
+                            <div class="ring ring-3"></div>
+                        </div>
+                        <div class="productivity-elements">
+                            <div class="element element-1">
+                                <i class="fas fa-target"></i>
+                            </div>
+                            <div class="element element-2">
+                                <i class="fas fa-calendar-check"></i>
+                            </div>
+                            <div class="element element-3">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div class="element element-4">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Habit Tracker -->
+    <section class="habit-tracker">
+        <div class="container">
+            <div class="tracker-header">
+                <h2 class="section-title">
+                    <i class="fas fa-calendar-check"></i>
+                    متتبع العادات اليومية
+                </h2>
+                <p class="section-subtitle">تتبع تقدمك اليومي وابن عادات إيجابية تدوم مدى الحياة</p>
+            </div>
+            
+            <div class="tracker-container">
+                <div class="tracker-sidebar">
+                    <div class="streak-counter">
+                        <div class="streak-number">7</div>
+                        <div class="streak-label">أيام متتالية</div>
+                        <div class="streak-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="weekly-progress">
+                        <h3>التقدم الأسبوعي</h3>
+                        <div class="progress-circle">
+                            <svg class="progress-ring" width="100" height="100">
+                                <circle class="progress-ring-circle" stroke="#ffa500" stroke-width="6" fill="transparent" r="42" cx="50" cy="50"/>
+                            </svg>
+                            <div class="progress-text">
+                                <span class="progress-percentage">78%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="quick-actions">
+                        <button class="btn-add-habit">
+                            <i class="fas fa-plus"></i>
+                            إضافة عادة جديدة
+                        </button>
+                        <button class="btn-view-stats">
+                            <i class="fas fa-chart-bar"></i>
+                            عرض الإحصائيات
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="tracker-main">
+                    <div class="date-navigation">
+                        <button class="btn-nav" id="prevWeek">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                        <div class="current-week">
+                            <span class="week-range">15 - 21 يناير 2024</span>
+                        </div>
+                        <button class="btn-nav" id="nextWeek">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="habits-grid">
+                        <div class="habit-row">
+                            <div class="habit-info">
+                                <div class="habit-icon">
+                                    <i class="fas fa-book-open"></i>
+                                </div>
+                                <div class="habit-details">
+                                    <h4 class="habit-name">قراءة 30 دقيقة</h4>
+                                    <p class="habit-description">قراءة كتاب أو مقال مفيد</p>
+                                </div>
+                            </div>
+                            <div class="habit-days">
+                                <div class="day-checkbox completed" data-day="sun">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox completed" data-day="mon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox completed" data-day="tue">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox completed" data-day="wed">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox completed" data-day="thu">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox" data-day="fri"></div>
+                                <div class="day-checkbox" data-day="sat"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="habit-row">
+                            <div class="habit-info">
+                                <div class="habit-icon">
+                                    <i class="fas fa-dumbbell"></i>
+                                </div>
+                                <div class="habit-details">
+                                    <h4 class="habit-name">تمرين رياضي</h4>
+                                    <p class="habit-description">20 دقيقة من النشاط البدني</p>
+                                </div>
+                            </div>
+                            <div class="habit-days">
+                                <div class="day-checkbox completed" data-day="sun">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox completed" data-day="mon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox" data-day="tue"></div>
+                                <div class="day-checkbox completed" data-day="wed">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox completed" data-day="thu">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox" data-day="fri"></div>
+                                <div class="day-checkbox" data-day="sat"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="habit-row">
+                            <div class="habit-info">
+                                <div class="habit-icon">
+                                    <i class="fas fa-water"></i>
+                                </div>
+                                <div class="habit-details">
+                                    <h4 class="habit-name">شرب 8 أكواب ماء</h4>
+                                    <p class="habit-description">الحفاظ على الترطيب الصحي</p>
+                                </div>
+                            </div>
+                            <div class="habit-days">
+                                <div class="day-checkbox completed" data-day="sun">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox completed" data-day="mon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox completed" data-day="tue">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox completed" data-day="wed">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox completed" data-day="thu">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox" data-day="fri"></div>
+                                <div class="day-checkbox" data-day="sat"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="habit-row">
+                            <div class="habit-info">
+                                <div class="habit-icon">
+                                    <i class="fas fa-moon"></i>
+                                </div>
+                                <div class="habit-details">
+                                    <h4 class="habit-name">النوم قبل 11 مساءً</h4>
+                                    <p class="habit-description">الحصول على نوم كافي وصحي</p>
+                                </div>
+                            </div>
+                            <div class="habit-days">
+                                <div class="day-checkbox completed" data-day="sun">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox" data-day="mon"></div>
+                                <div class="day-checkbox completed" data-day="tue">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox completed" data-day="wed">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox" data-day="thu"></div>
+                                <div class="day-checkbox" data-day="fri"></div>
+                                <div class="day-checkbox" data-day="sat"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="habit-row">
+                            <div class="habit-info">
+                                <div class="habit-icon">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <div class="habit-details">
+                                    <h4 class="habit-name">تأمل 10 دقائق</h4>
+                                    <p class="habit-description">ممارسة التأمل والاسترخاء</p>
+                                </div>
+                            </div>
+                            <div class="habit-days">
+                                <div class="day-checkbox completed" data-day="sun">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox completed" data-day="mon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox completed" data-day="tue">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox" data-day="wed"></div>
+                                <div class="day-checkbox completed" data-day="thu">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="day-checkbox" data-day="fri"></div>
+                                <div class="day-checkbox" data-day="sat"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="days-header">
+                        <div class="day-label">الأحد</div>
+                        <div class="day-label">الاثنين</div>
+                        <div class="day-label">الثلاثاء</div>
+                        <div class="day-label">الأربعاء</div>
+                        <div class="day-label">الخميس</div>
+                        <div class="day-label">الجمعة</div>
+                        <div class="day-label">السبت</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productivity Tips -->
+    <section class="productivity-tips">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-lightbulb"></i>
+                    نصائح الإنتاجية الذهبية
+                </h2>
+                <p class="section-subtitle">تعلم أفضل الاستراتيجيات لزيادة إنتاجيتك وتحقيق أهدافك</p>
+            </div>
+            
+            <div class="tips-categories">
+                <button class="category-btn active" data-category="time">إدارة الوقت</button>
+                <button class="category-btn" data-category="focus">التركيز</button>
+                <button class="category-btn" data-category="energy">إدارة الطاقة</button>
+                <button class="category-btn" data-category="goals">تحقيق الأهداف</button>
+                <button class="category-btn" data-category="habits">بناء العادات</button>
+            </div>
+            
+            <div class="tips-content">
+                <div class="tips-grid active" data-category="time">
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-tomato-alt"></i>
+                            </div>
+                            <div class="tip-difficulty easy">
+                                <i class="fas fa-leaf"></i>
+                                سهل
+                            </div>
+                        </div>
+                        <h3 class="tip-title">تقنية البومودورو</h3>
+                        <p class="tip-description">اعمل لمدة 25 دقيقة ثم خذ استراحة 5 دقائق. هذه التقنية تحسن التركيز وتقلل الإرهاق.</p>
+                        <div class="tip-steps">
+                            <div class="step">
+                                <span class="step-number">1</span>
+                                <span class="step-text">اختر مهمة واحدة</span>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">2</span>
+                                <span class="step-text">اضبط المؤقت على 25 دقيقة</span>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">3</span>
+                                <span class="step-text">اعمل بتركيز كامل</span>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">4</span>
+                                <span class="step-text">خذ استراحة 5 دقائق</span>
+                            </div>
+                        </div>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">ابدأ مؤقت البومودورو</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-list-ol"></i>
+                            </div>
+                            <div class="tip-difficulty medium">
+                                <i class="fas fa-star"></i>
+                                متوسط
+                            </div>
+                        </div>
+                        <h3 class="tip-title">مصفوفة أيزنهاور</h3>
+                        <p class="tip-description">صنف مهامك حسب الأهمية والإلحاح لتحديد الأولويات بشكل أفضل.</p>
+                        <div class="eisenhower-matrix">
+                            <div class="matrix-quadrant urgent-important">
+                                <h4>عاجل ومهم</h4>
+                                <p>افعل الآن</p>
+                            </div>
+                            <div class="matrix-quadrant important-not-urgent">
+                                <h4>مهم وغير عاجل</h4>
+                                <p>خطط له</p>
+                            </div>
+                            <div class="matrix-quadrant urgent-not-important">
+                                <h4>عاجل وغير مهم</h4>
+                                <p>فوض أو أجل</p>
+                            </div>
+                            <div class="matrix-quadrant not-urgent-not-important">
+                                <h4>غير عاجل وغير مهم</h4>
+                                <p>احذف</p>
+                            </div>
+                        </div>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">إنشاء مصفوفة</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="tip-difficulty easy">
+                                <i class="fas fa-leaf"></i>
+                                سهل
+                            </div>
+                        </div>
+                        <h3 class="tip-title">تجميع المهام المتشابهة</h3>
+                        <p class="tip-description">اجمع المهام المتشابهة وأنجزها في وقت واحد لتوفير الوقت والطاقة.</p>
+                        <div class="tip-examples">
+                            <div class="example">
+                                <i class="fas fa-envelope"></i>
+                                <span>الرد على جميع الإيميلات مرة واحدة</span>
+                            </div>
+                            <div class="example">
+                                <i class="fas fa-phone"></i>
+                                <span>إجراء جميع المكالمات في فترة محددة</span>
+                            </div>
+                            <div class="example">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>تجميع جميع المشتريات في رحلة واحدة</span>
+                            </div>
+                        </div>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">إنشاء قائمة تجميع</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tips-grid" data-category="focus">
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="tip-difficulty easy">
+                                <i class="fas fa-leaf"></i>
+                                سهل
+                            </div>
+                        </div>
+                        <h3 class="tip-title">إزالة المشتتات الرقمية</h3>
+                        <p class="tip-description">أغلق الإشعارات غير الضرورية وضع هاتفك في وضع عدم الإزعاج أثناء العمل.</p>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">دليل إعدادات التركيز</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tips-grid" data-category="energy">
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-battery-full"></i>
+                            </div>
+                            <div class="tip-difficulty medium">
+                                <i class="fas fa-star"></i>
+                                متوسط
+                            </div>
+                        </div>
+                        <h3 class="tip-title">تحديد أوقات الذروة</h3>
+                        <p class="tip-description">اكتشف الأوقات التي تكون فيها طاقتك في أعلى مستوياتها وخصصها للمهام المهمة.</p>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">اختبار الطاقة</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tips-grid" data-category="goals">
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <div class="tip-difficulty hard">
+                                <i class="fas fa-fire"></i>
+                                متقدم
+                            </div>
+                        </div>
+                        <h3 class="tip-title">تقنية SMART للأهداف</h3>
+                        <p class="tip-description">اجعل أهدافك محددة وقابلة للقياس وقابلة للتحقيق وذات صلة ومحددة بوقت.</p>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">منشئ الأهداف الذكية</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tips-grid" data-category="habits">
+                    <div class="tip-card">
+                        <div class="tip-header">
+                            <div class="tip-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <div class="tip-difficulty medium">
+                                <i class="fas fa-star"></i>
+                                متوسط
+                            </div>
+                        </div>
+                        <h3 class="tip-title">قاعدة الدقيقتين</h3>
+                        <p class="tip-description">إذا كانت المهمة تستغرق أقل من دقيقتين، افعلها فوراً بدلاً من تأجيلها.</p>
+                        <div class="tip-actions">
+                            <button class="btn-tip-action">قائمة المهام السريعة</button>
+                            <button class="btn-tip-learn">تعلم المزيد</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Motivational Quotes -->
+    <section class="motivational-quotes">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-quote-right"></i>
+                    اقتباسات محفزة
+                </h2>
+                <p class="section-subtitle">كلمات ملهمة لتحفيزك على تحقيق أهدافك</p>
+            </div>
+            
+            <div class="quotes-carousel">
+                <div class="quote-card active">
+                    <div class="quote-content">
+                        <div class="quote-text">
+                            "النجاح هو مجموع الجهود الصغيرة المتكررة يوماً بعد يوم"
+                        </div>
+                        <div class="quote-author">روبرت كولير</div>
+                    </div>
+                    <div class="quote-decoration">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                </div>
+                
+                <div class="quote-card">
+                    <div class="quote-content">
+                        <div class="quote-text">
+                            "الطريقة الوحيدة للقيام بعمل عظيم هي أن تحب ما تفعله"
+                        </div>
+                        <div class="quote-author">ستيف جوبز</div>
+                    </div>
+                    <div class="quote-decoration">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                </div>
+                
+                <div class="quote-card">
+                    <div class="quote-content">
+                        <div class="quote-text">
+                            "لا تؤجل عمل اليوم إلى الغد، فالغد له عمله الخاص"
+                        </div>
+                        <div class="quote-author">بنجامين فرانكلين</div>
+                    </div>
+                    <div class="quote-decoration">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                </div>
+                
+                <div class="quote-card">
+                    <div class="quote-content">
+                        <div class="quote-text">
+                            "الانضباط هو الجسر بين الأهداف والإنجاز"
+                        </div>
+                        <div class="quote-author">جيم رون</div>
+                    </div>
+                    <div class="quote-decoration">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="quote-controls">
+                <button class="quote-btn prev">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="quote-indicators">
+                    <span class="indicator active"></span>
+                    <span class="indicator"></span>
+                    <span class="indicator"></span>
+                    <span class="indicator"></span>
+                </div>
+                <button class="quote-btn next">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productivity Tools -->
+    <section class="productivity-tools">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-tools"></i>
+                    أدوات الإنتاجية
+                </h2>
+                <p class="section-subtitle">استخدم هذه الأدوات لتحسين إنتاجيتك وتنظيم وقتك</p>
+            </div>
+            
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="tool-title">مؤقت البومودورو</h3>
+                    <p class="tool-description">مؤقت للعمل بتقنية البومودورو</p>
+                    <div class="tool-interface">
+                        <div class="timer-display">
+                            <div class="timer-circle">
+                                <svg class="timer-ring" width="120" height="120">
+                                    <circle class="timer-ring-circle" stroke="#ffa500" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                </svg>
+                                <div class="timer-text">
+                                    <span class="timer-minutes">25</span>
+                                    <span class="timer-seconds">:00</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timer-controls">
+                            <button class="btn-timer start">
+                                <i class="fas fa-play"></i>
+                                ابدأ
+                            </button>
+                            <button class="btn-timer pause" style="display: none;">
+                                <i class="fas fa-pause"></i>
+                                توقف
+                            </button>
+                            <button class="btn-timer reset">
+                                <i class="fas fa-redo"></i>
+                                إعادة تعيين
+                            </button>
+                        </div>
+                        <div class="timer-settings">
+                            <label>
+                                وقت العمل: <span id="workTimeValue">25</span> دقيقة
+                                <input type="range" id="workTimeSlider" min="15" max="60" value="25">
+                            </label>
+                            <label>
+                                وقت الاستراحة: <span id="breakTimeValue">5</span> دقائق
+                                <input type="range" id="breakTimeSlider" min="3" max="15" value="5">
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3 class="tool-title">منظم المهام</h3>
+                    <p class="tool-description">نظم مهامك حسب الأولوية</p>
+                    <div class="tool-interface">
+                        <div class="task-input">
+                            <input type="text" id="newTask" placeholder="أضف مهمة جديدة...">
+                            <select id="taskPriority">
+                                <option value="high">عالية</option>
+                                <option value="medium" selected>متوسطة</option>
+                                <option value="low">منخفضة</option>
+                            </select>
+                            <button class="btn-add-task">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                        <div class="tasks-list">
+                            <div class="task-item high">
+                                <div class="task-checkbox">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="task-content">
+                                    <span class="task-text">إنهاء تقرير المشروع</span>
+                                    <span class="task-priority">عالية</span>
+                                </div>
+                                <button class="btn-delete-task">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </div>
+                            <div class="task-item medium">
+                                <div class="task-checkbox">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="task-content">
+                                    <span class="task-text">مراجعة الإيميلات</span>
+                                    <span class="task-priority">متوسطة</span>
+                                </div>
+                                <button class="btn-delete-task">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </div>
+                            <div class="task-item low">
+                                <div class="task-checkbox">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="task-content">
+                                    <span class="task-text">تنظيف المكتب</span>
+                                    <span class="task-priority">منخفضة</span>
+                                </div>
+                                <button class="btn-delete-task">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3 class="tool-title">محلل الوقت</h3>
+                    <p class="tool-description">تتبع كيف تقضي وقتك</p>
+                    <div class="tool-interface">
+                        <div class="time-categories">
+                            <div class="category-item">
+                                <div class="category-color work"></div>
+                                <span class="category-name">العمل</span>
+                                <span class="category-time">6.5 ساعة</span>
+                            </div>
+                            <div class="category-item">
+                                <div class="category-color learning"></div>
+                                <span class="category-name">التعلم</span>
+                                <span class="category-time">2 ساعة</span>
+                            </div>
+                            <div class="category-item">
+                                <div class="category-color exercise"></div>
+                                <span class="category-name">الرياضة</span>
+                                <span class="category-time">1 ساعة</span>
+                            </div>
+                            <div class="category-item">
+                                <div class="category-color entertainment"></div>
+                                <span class="category-name">الترفيه</span>
+                                <span class="category-time">2.5 ساعة</span>
+                            </div>
+                        </div>
+                        <div class="time-chart">
+                            <canvas id="timeChart" width="200" height="200"></canvas>
+                        </div>
+                        <button class="btn-start-tracking">
+                            <i class="fas fa-play"></i>
+                            ابدأ التتبع
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<style>
+.productivity-verse {
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+.productivity-hero {
+    background: linear-gradient(135deg, #ffa500, #ffd700);
+    color: white;
+    padding: 4rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.productivity-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="lightning" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M10,2 L15,8 L12,8 L18,18 L13,12 L16,12 L10,2 Z" fill="rgba(255,255,255,0.1)"/></pattern></defs><rect width="100" height="100" fill="url(%23lightning)"/></svg>');
+    opacity: 0.3;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.breadcrumb {
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+}
+
+.breadcrumb a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: white;
+}
+
+.breadcrumb i {
+    margin: 0 0.5rem;
+    font-size: 0.8rem;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+.productivity-stats {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-icon {
+    font-size: 2rem;
+    color: #fff3cd;
+}
+
+.stat-number {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: white;
+    color: #ffa500;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: #ffa500;
+}
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.productivity-engine {
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+
+.engine-core {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 4rem;
+    color: white;
+    animation: enginePulse 2s infinite;
+}
+
+.energy-rings {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.ring {
+    position: absolute;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    animation: ringRotate 8s linear infinite;
+}
+
+.ring-1 {
+    width: 80%;
+    height: 80%;
+    top: 10%;
+    left: 10%;
+    animation-duration: 6s;
+}
+
+.ring-2 {
+    width: 60%;
+    height: 60%;
+    top: 20%;
+    left: 20%;
+    animation-duration: 10s;
+    animation-direction: reverse;
+}
+
+.ring-3 {
+    width: 40%;
+    height: 40%;
+    top: 30%;
+    left: 30%;
+    animation-duration: 4s;
+}
+
+.productivity-elements {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.element {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    animation: elementBounce 3s infinite;
+}
+
+.element-1 {
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    animation-delay: 0s;
+}
+
+.element-2 {
+    right: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    animation-delay: 0.75s;
+}
+
+.element-3 {
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    animation-delay: 1.5s;
+}
+
+.element-4 {
+    left: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    animation-delay: 2.25s;
+}
+
+@keyframes enginePulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.2); }
+}
+
+@keyframes ringRotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes elementBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-15px) scale(1.1); }
+}
+
+.habit-tracker {
+    padding: 4rem 0;
+    background: white;
+}
+
+.tracker-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.tracker-container {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 3rem;
+}
+
+.tracker-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.streak-counter {
+    background: linear-gradient(135deg, #ffa500, #ffd700);
+    color: white;
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.streak-counter::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+    animation: streakGlow 3s infinite;
+}
+
+.streak-number {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.streak-label {
+    font-size: 1rem;
+    opacity: 0.9;
+    margin-bottom: 1rem;
+}
+
+.streak-icon {
+    font-size: 2rem;
+    animation: fireFlicker 1.5s infinite;
+}
+
+@keyframes streakGlow {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(180deg); }
+}
+
+@keyframes fireFlicker {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.weekly-progress {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.weekly-progress h3 {
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.progress-circle {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.progress-ring {
+    transform: rotate(-90deg);
+}
+
+.progress-ring-circle {
+    stroke-dasharray: 264;
+    stroke-dashoffset: 58;
+    transition: stroke-dashoffset 0.5s ease;
+}
+
+.progress-text {
+    position: absolute;
+    text-align: center;
+}
+
+.progress-percentage {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffa500;
+}
+
+.quick-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.btn-add-habit, .btn-view-stats {
+    padding: 1rem;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.btn-add-habit {
+    background: #ffa500;
+    color: white;
+}
+
+.btn-add-habit:hover {
+    background: #e6940a;
+    transform: translateY(-2px);
+}
+
+.btn-view-stats {
+    background: transparent;
+    color: #ffa500;
+    border: 2px solid #ffa500;
+}
+
+.btn-view-stats:hover {
+    background: #ffa500;
+    color: white;
+}
+
+.tracker-main {
+    background: #f8f9fa;
+    border-radius: 20px;
+    padding: 2rem;
+    position: relative;
+}
+
+.date-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.btn-nav {
+    background: #ffa500;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.btn-nav:hover {
+    background: #e6940a;
+    transform: scale(1.1);
+}
+
+.current-week {
+    text-align: center;
+}
+
+.week-range {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.days-header {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding-right: 300px;
+}
+
+.day-label {
+    text-align: center;
+    font-weight: 600;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.habits-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.habit-row {
+    display: grid;
+    grid-template-columns: 300px repeat(7, 1fr);
+    gap: 1rem;
+    align-items: center;
+    background: white;
+    padding: 1rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.habit-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.habit-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #ffa500, #ffd700);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.habit-details h4 {
+    margin: 0 0 0.25rem 0;
+    color: #333;
+    font-size: 1rem;
+}
+
+.habit-details p {
+    margin: 0;
+    color: #666;
+    font-size: 0.8rem;
+}
+
+.habit-days {
+    display: contents;
+}
+
+.day-checkbox {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #e0e0e0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    justify-self: center;
+}
+
+.day-checkbox:hover {
+    border-color: #ffa500;
+    transform: scale(1.1);
+}
+
+.day-checkbox.completed {
+    background: #ffa500;
+    border-color: #ffa500;
+    color: white;
+}
+
+.productivity-tips {
+    padding: 4rem 0;
+    background: #f8f9fa;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.tips-categories {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.category-btn {
+    padding: 0.8rem 1.5rem;
+    border: 2px solid #ffa500;
+    background: transparent;
+    color: #ffa500;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.category-btn.active,
+.category-btn:hover {
+    background: #ffa500;
+    color: white;
+}
+
+.tips-content {
+    position: relative;
+}
+
+.tips-grid {
+    display: none;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.tips-grid.active {
+    display: grid;
+}
+
+.tip-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(255, 165, 0, 0.15);
+}
+
+.tip-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.tip-icon {
+    font-size: 2.5rem;
+    color: #ffa500;
+}
+
+.tip-difficulty {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.tip-difficulty.easy {
+    background: #e8f5e8;
+    color: #4caf50;
+}
+
+.tip-difficulty.medium {
+    background: #fff3e0;
+    color: #ff9800;
+}
+
+.tip-difficulty.hard {
+    background: #ffebee;
+    color: #f44336;
+}
+
+.tip-title {
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.tip-description {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.tip-steps {
+    margin-bottom: 1.5rem;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.step-number {
+    width: 30px;
+    height: 30px;
+    background: #ffa500;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.step-text {
+    color: #666;
+}
+
+.eisenhower-matrix {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.matrix-quadrant {
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.matrix-quadrant h4 {
+    margin: 0 0 0.5rem 0;
+    font-size: 0.9rem;
+}
+
+.matrix-quadrant p {
+    margin: 0;
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+.urgent-important {
+    background: #ffebee;
+    color: #f44336;
+}
+
+.important-not-urgent {
+    background: #e8f5e8;
+    color: #4caf50;
+}
+
+.urgent-not-important {
+    background: #fff3e0;
+    color: #ff9800;
+}
+
+.not-urgent-not-important {
+    background: #f3e5f5;
+    color: #9c27b0;
+}
+
+.tip-examples {
+    margin-bottom: 1.5rem;
+}
+
+.example {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.example i {
+    color: #ffa500;
+}
+
+.tip-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-tip-action, .btn-tip-learn {
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    font-size: 0.9rem;
+}
+
+.btn-tip-action {
+    background: #ffa500;
+    color: white;
+    flex: 1;
+}
+
+.btn-tip-action:hover {
+    background: #e6940a;
+    transform: translateY(-2px);
+}
+
+.btn-tip-learn {
+    background: transparent;
+    color: #ffa500;
+    border: 2px solid #ffa500;
+}
+
+.btn-tip-learn:hover {
+    background: #ffa500;
+    color: white;
+}
+
+.motivational-quotes {
+    padding: 4rem 0;
+    background: white;
+}
+
+.quotes-carousel {
+    position: relative;
+    height: 200px;
+    margin-bottom: 2rem;
+}
+
+.quote-card {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, #ffa500, #ffd700);
+    border-radius: 20px;
+    padding: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    opacity: 0;
+    transform: translateX(100px);
+    transition: all 0.5s ease;
+}
+
+.quote-card.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.quote-content {
+    flex: 1;
+}
+
+.quote-text {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.quote-author {
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+.quote-decoration {
+    font-size: 4rem;
+    opacity: 0.3;
+}
+
+.quote-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.quote-btn {
+    background: #ffa500;
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.quote-btn:hover {
+    background: #e6940a;
+    transform: scale(1.1);
+}
+
+.quote-indicators {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #e0e0e0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.indicator.active {
+    background: #ffa500;
+}
+
+.productivity-tools {
+    padding: 4rem 0;
+    background: #f8f9fa;
+}
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+}
+
+.tool-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.tool-icon {
+    font-size: 3rem;
+    color: #ffa500;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.tool-title {
+    font-size: 1.3rem;
+    color: #333;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.tool-description {
+    color: #666;
+    text-align: center;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+}
+
+.tool-interface {
+    background: #f8f9fa;
+    border-radius: 15px;
+    padding: 1.5rem;
+}
+
+.timer-display {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.timer-circle {
+    position: relative;
+}
+
+.timer-ring {
+    transform: rotate(-90deg);
+}
+
+.timer-ring-circle {
+    stroke-dasharray: 327;
+    stroke-dashoffset: 0;
+    transition: stroke-dashoffset 1s linear;
+}
+
+.timer-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.timer-minutes {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.timer-seconds {
+    font-size: 1.5rem;
+    color: #666;
+}
+
+.timer-controls {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.btn-timer {
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btn-timer.start {
+    background: #4caf50;
+    color: white;
+}
+
+.btn-timer.pause {
+    background: #ff9800;
+    color: white;
+}
+
+.btn-timer.reset {
+    background: #f44336;
+    color: white;
+}
+
+.btn-timer:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.timer-settings {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.timer-settings label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.timer-settings input[type="range"] {
+    width: 100%;
+    height: 6px;
+    border-radius: 3px;
+    background: #e0e0e0;
+    outline: none;
+    -webkit-appearance: none;
+}
+
+.timer-settings input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #ffa500;
+    cursor: pointer;
+}
+
+.task-input {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.task-input input {
+    flex: 1;
+    padding: 0.8rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.task-input input:focus {
+    border-color: #ffa500;
+}
+
+.task-input select {
+    padding: 0.8rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    outline: none;
+    background: white;
+}
+
+.btn-add-task {
+    background: #ffa500;
+    color: white;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-add-task:hover {
+    background: #e6940a;
+}
+
+.tasks-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: white;
+    border-radius: 10px;
+    margin-bottom: 0.5rem;
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.task-item.high {
+    border-left-color: #f44336;
+}
+
+.task-item.medium {
+    border-left-color: #ff9800;
+}
+
+.task-item.low {
+    border-left-color: #4caf50;
+}
+
+.task-checkbox {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #e0e0e0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.task-checkbox:hover {
+    border-color: #ffa500;
+}
+
+.task-checkbox.completed {
+    background: #4caf50;
+    border-color: #4caf50;
+    color: white;
+}
+
+.task-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.task-text {
+    color: #333;
+    font-weight: 500;
+}
+
+.task-priority {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.btn-delete-task {
+    background: transparent;
+    border: none;
+    color: #f44336;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-delete-task:hover {
+    background: #ffebee;
+}
+
+.time-categories {
+    margin-bottom: 2rem;
+}
+
+.category-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border-radius: 10px;
+    background: white;
+}
+
+.category-color {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+
+.category-color.work {
+    background: #2196f3;
+}
+
+.category-color.learning {
+    background: #4caf50;
+}
+
+.category-color.exercise {
+    background: #ff9800;
+}
+
+.category-color.entertainment {
+    background: #9c27b0;
+}
+
+.category-name {
+    flex: 1;
+    color: #333;
+    font-weight: 500;
+}
+
+.category-time {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.time-chart {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.btn-start-tracking {
+    width: 100%;
+    padding: 1rem;
+    background: #ffa500;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-start-tracking:hover {
+    background: #e6940a;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .productivity-stats {
+        justify-content: center;
+    }
+    
+    .tracker-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .habit-row {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .habit-days {
+        display: flex;
+        justify-content: center;
+        gap: 0.5rem;
+        margin-top: 1rem;
+    }
+    
+    .days-header {
+        display: none;
+    }
+    
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .quote-card {
+        padding: 2rem;
+    }
+    
+    .quote-text {
+        font-size: 1.2rem;
+    }
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Habit Tracker Functionality
+    const dayCheckboxes = document.querySelectorAll('.day-checkbox');
+    dayCheckboxes.forEach(checkbox => {
+        checkbox.addEventListener('click', function() {
+            this.classList.toggle('completed');
+            if (this.classList.contains('completed')) {
+                this.innerHTML = '<i class="fas fa-check"></i>';
+            } else {
+                this.innerHTML = '';
+            }
+            updateWeeklyProgress();
+        });
+    });
+
+    function updateWeeklyProgress() {
+        const totalCheckboxes = dayCheckboxes.length;
+        const completedCheckboxes = document.querySelectorAll('.day-checkbox.completed').length;
+        const percentage = Math.round((completedCheckboxes / totalCheckboxes) * 100);
+        
+        const progressCircle = document.querySelector('.progress-ring-circle');
+        const progressText = document.querySelector('.progress-percentage');
+        
+        if (progressCircle && progressText) {
+            const circumference = 2 * Math.PI * 42;
+            const offset = circumference - (percentage / 100) * circumference;
+            progressCircle.style.strokeDashoffset = offset;
+            progressText.textContent = percentage + '%';
+        }
+    }
+
+    // Tips Categories
+    const categoryBtns = document.querySelectorAll('.category-btn');
+    const tipsGrids = document.querySelectorAll('.tips-grid');
+
+    categoryBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            const category = this.dataset.category;
+            
+            categoryBtns.forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+            
+            tipsGrids.forEach(grid => {
+                grid.classList.remove('active');
+                if (grid.dataset.category === category) {
+                    grid.classList.add('active');
+                }
+            });
+        });
+    });
+
+    // Quote Carousel
+    const quoteCards = document.querySelectorAll('.quote-card');
+    const indicators = document.querySelectorAll('.indicator');
+    const prevBtn = document.querySelector('.quote-btn.prev');
+    const nextBtn = document.querySelector('.quote-btn.next');
+    let currentQuote = 0;
+
+    function showQuote(index) {
+        quoteCards.forEach((card, i) => {
+            card.classList.toggle('active', i === index);
+        });
+        indicators.forEach((indicator, i) => {
+            indicator.classList.toggle('active', i === index);
+        });
+    }
+
+    function nextQuote() {
+        currentQuote = (currentQuote + 1) % quoteCards.length;
+        showQuote(currentQuote);
+    }
+
+    function prevQuote() {
+        currentQuote = (currentQuote - 1 + quoteCards.length) % quoteCards.length;
+        showQuote(currentQuote);
+    }
+
+    if (nextBtn) nextBtn.addEventListener('click', nextQuote);
+    if (prevBtn) prevBtn.addEventListener('click', prevQuote);
+
+    indicators.forEach((indicator, index) => {
+        indicator.addEventListener('click', () => {
+            currentQuote = index;
+            showQuote(currentQuote);
+        });
+    });
+
+    // Auto-advance quotes
+    setInterval(nextQuote, 5000);
+
+    // Pomodoro Timer
+    let timerInterval;
+    let timeLeft = 25 * 60; // 25 minutes in seconds
+    let isRunning = false;
+    let isWorkTime = true;
+
+    const timerMinutes = document.querySelector('.timer-minutes');
+    const timerSeconds = document.querySelector('.timer-seconds');
+    const startBtn = document.querySelector('.btn-timer.start');
+    const pauseBtn = document.querySelector('.btn-timer.pause');
+    const resetBtn = document.querySelector('.btn-timer.reset');
+    const timerCircle = document.querySelector('.timer-ring-circle');
+    const workTimeSlider = document.getElementById('workTimeSlider');
+    const breakTimeSlider = document.getElementById('breakTimeSlider');
+    const workTimeValue = document.getElementById('workTimeValue');
+    const breakTimeValue = document.getElementById('breakTimeValue');
+
+    function updateTimerDisplay() {
+        const minutes = Math.floor(timeLeft / 60);
+        const seconds = timeLeft % 60;
+        if (timerMinutes) timerMinutes.textContent = minutes;
+        if (timerSeconds) timerSeconds.textContent = ':' + seconds.toString().padStart(2, '0');
+        
+        // Update circle progress
+        if (timerCircle) {
+            const totalTime = isWorkTime ? parseInt(workTimeSlider?.value || 25) * 60 : parseInt(breakTimeSlider?.value || 5) * 60;
+            const progress = (totalTime - timeLeft) / totalTime;
+            const circumference = 2 * Math.PI * 52;
+            const offset = circumference * progress;
+            timerCircle.style.strokeDashoffset = circumference - offset;
+        }
+    }
+
+    function startTimer() {
+        if (!isRunning) {
+            isRunning = true;
+            if (startBtn) startBtn.style.display = 'none';
+            if (pauseBtn) pauseBtn.style.display = 'flex';
+            
+            timerInterval = setInterval(() => {
+                timeLeft--;
+                updateTimerDisplay();
+                
+                if (timeLeft <= 0) {
+                    // Timer finished
+                    clearInterval(timerInterval);
+                    isRunning = false;
+                    
+                    // Switch between work and break
+                    isWorkTime = !isWorkTime;
+                    timeLeft = isWorkTime ? 
+                        parseInt(workTimeSlider?.value || 25) * 60 : 
+                        parseInt(breakTimeSlider?.value || 5) * 60;
+                    
+                    // Show notification
+                    alert(isWorkTime ? 'استراحة انتهت! وقت العمل' : 'وقت العمل انتهى! خذ استراحة');
+                    
+                    if (startBtn) startBtn.style.display = 'flex';
+                    if (pauseBtn) pauseBtn.style.display = 'none';
+                    updateTimerDisplay();
+                }
+            }, 1000);
+        }
+    }
+
+    function pauseTimer() {
+        if (isRunning) {
+            clearInterval(timerInterval);
+            isRunning = false;
+            if (startBtn) startBtn.style.display = 'flex';
+            if (pauseBtn) pauseBtn.style.display = 'none';
+        }
+    }
+
+    function resetTimer() {
+        clearInterval(timerInterval);
+        isRunning = false;
+        isWorkTime = true;
+        timeLeft = parseInt(workTimeSlider?.value || 25) * 60;
+        if (startBtn) startBtn.style.display = 'flex';
+        if (pauseBtn) pauseBtn.style.display = 'none';
+        updateTimerDisplay();
+    }
+
+    if (startBtn) startBtn.addEventListener('click', startTimer);
+    if (pauseBtn) pauseBtn.addEventListener('click', pauseTimer);
+    if (resetBtn) resetBtn.addEventListener('click', resetTimer);
+
+    // Timer settings
+    if (workTimeSlider) {
+        workTimeSlider.addEventListener('input', function() {
+            if (workTimeValue) workTimeValue.textContent = this.value;
+            if (!isRunning && isWorkTime) {
+                timeLeft = parseInt(this.value) * 60;
+                updateTimerDisplay();
+            }
+        });
+    }
+
+    if (breakTimeSlider) {
+        breakTimeSlider.addEventListener('input', function() {
+            if (breakTimeValue) breakTimeValue.textContent = this.value;
+            if (!isRunning && !isWorkTime) {
+                timeLeft = parseInt(this.value) * 60;
+                updateTimerDisplay();
+            }
+        });
+    }
+
+    // Task Manager
+    const newTaskInput = document.getElementById('newTask');
+    const taskPrioritySelect = document.getElementById('taskPriority');
+    const addTaskBtn = document.querySelector('.btn-add-task');
+    const tasksList = document.querySelector('.tasks-list');
+
+    function addTask() {
+        const taskText = newTaskInput?.value.trim();
+        const priority = taskPrioritySelect?.value || 'medium';
+        
+        if (taskText) {
+            const taskItem = document.createElement('div');
+            taskItem.className = `task-item ${priority}`;
+            taskItem.innerHTML = `
+                <div class="task-checkbox">
+                    <i class="fas fa-check"></i>
+                </div>
+                <div class="task-content">
+                    <span class="task-text">${taskText}</span>
+                    <span class="task-priority">${priority === 'high' ? 'عالية' : priority === 'medium' ? 'متوسطة' : 'منخفضة'}</span>
+                </div>
+                <button class="btn-delete-task">
+                    <i class="fas fa-trash"></i>
+                </button>
+            `;
+            
+            if (tasksList) tasksList.appendChild(taskItem);
+            if (newTaskInput) newTaskInput.value = '';
+            
+            // Add event listeners to new task
+            const checkbox = taskItem.querySelector('.task-checkbox');
+            const deleteBtn = taskItem.querySelector('.btn-delete-task');
+            
+            checkbox.addEventListener('click', function() {
+                this.classList.toggle('completed');
+                taskItem.style.opacity = this.classList.contains('completed') ? '0.6' : '1';
+            });
+            
+            deleteBtn.addEventListener('click', function() {
+                taskItem.remove();
+            });
+        }
+    }
+
+    if (addTaskBtn) addTaskBtn.addEventListener('click', addTask);
+    if (newTaskInput) {
+        newTaskInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                addTask();
+            }
+        });
+    }
+
+    // Initialize existing task interactions
+    document.querySelectorAll('.task-checkbox').forEach(checkbox => {
+        checkbox.addEventListener('click', function() {
+            this.classList.toggle('completed');
+            const taskItem = this.closest('.task-item');
+            if (taskItem) {
+                taskItem.style.opacity = this.classList.contains('completed') ? '0.6' : '1';
+            }
+        });
+    });
+
+    document.querySelectorAll('.btn-delete-task').forEach(btn => {
+        btn.addEventListener('click', function() {
+            this.closest('.task-item').remove();
+        });
+    });
+
+    // Initialize displays
+    updateTimerDisplay();
+    updateWeeklyProgress();
+});
+</script>
+
+{% endblock %}

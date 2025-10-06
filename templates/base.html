@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}شلبي فيرس - Shalabi Verse{% endblock %}</title>
+    
+    <!-- خطوط عربية جميلة -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- ملف CSS الرئيسي -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <!-- إصلاحات النصوص العربية -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/arabic-fixes.css') }}">
+    
+    <!-- تأثيرات الجسيمات الكونية -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/cosmic-particles.css') }}">
+    
+    {% block extra_css %}{% endblock %}
+</head>
+<body{% if request.endpoint and 'programming' in request.endpoint %} class="programming-page"{% elif request.endpoint and 'ai' in request.endpoint %} class="ai-page"{% endif %}>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="{{ url_for('home') }}">
+                    <i class="fas fa-star"></i>
+                    <span>شلبي فيرس</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="{{ url_for('programming.index') }}" class="nav-link programming">
+                    <i class="fas fa-laptop-code"></i>
+                    <span>البرمجة</span>
+                </a>
+                <a href="{{ url_for('ai.index') }}" class="nav-link ai">
+                    <i class="fas fa-brain"></i>
+                    <span>الذكاء الاصطناعي</span>
+                </a>
+                <a href="{{ url_for('security.index') }}" class="nav-link security">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>الأمان</span>
+                </a>
+                <a href="{{ url_for('productivity.index') }}" class="nav-link productivity">
+                    <i class="fas fa-bolt"></i>
+                    <span>الإنتاجية</span>
+                </a>
+            </div>
+            
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main-content">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- تذييل الصفحة -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>شلبي فيرس</h3>
+                    <p>منصة تعليمية تفاعلية للمتحدثين بالعربية</p>
+                </div>
+                <div class="footer-section">
+                    <h4>البوابات</h4>
+                    <ul>
+                        <li><a href="{{ url_for('programming.index') }}">بوابة البرمجة</a></li>
+                        <li><a href="{{ url_for('ai.index') }}">بوابة الذكاء الاصطناعي</a></li>
+                        <li><a href="{{ url_for('security.index') }}">بوابة الأمان</a></li>
+                        <li><a href="{{ url_for('productivity.index') }}">بوابة الإنتاجية</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 شلبي فيرس - جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ملفات JavaScript -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

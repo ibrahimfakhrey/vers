@@ -1,0 +1,679 @@
+{% extends "base.html" %}
+
+{% block title %}بوابة البرمجة - شلبي فيرس{% endblock %}
+
+{% block content %}
+<div class="verse-container programming-verse">
+    <!-- Hero Section -->
+    <section class="verse-hero">
+        <div class="hero-content">
+            <div class="hero-icon">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+            <h1 class="verse-title">بوابة البرمجة</h1>
+            <p class="verse-subtitle">رحلتك في عالم البرمجة تبدأ من هنا</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">15</span>
+                    <span class="stat-label">دورة تدريبية</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">200+</span>
+                    <span class="stat-label">تمرين عملي</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">مشروع تطبيقي</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-animation">
+            <div class="code-animation">
+                <div class="code-line">print("مرحباً بك في عالم البرمجة")</div>
+                <div class="code-line">for i in range(10):</div>
+                <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;print(f"خطوة {i+1}")</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Path Section -->
+    <section class="learning-path">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-route"></i>
+                خريطة التعلم
+            </h2>
+            <div class="roadmap">
+                <div class="roadmap-item beginner active">
+                    <div class="roadmap-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="roadmap-content">
+                        <h3>المبتدئ</h3>
+                        <p>ابدأ مع Scratch وتعلم أساسيات البرمجة</p>
+                        <div class="roadmap-progress">
+                            <div class="progress-bar" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="roadmap-arrow">
+                    <i class="fas fa-arrow-left"></i>
+                </div>
+                <div class="roadmap-item intermediate">
+                    <div class="roadmap-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <div class="roadmap-content">
+                        <h3>المتوسط</h3>
+                        <p>انتقل إلى Python وطور مهاراتك</p>
+                        <div class="roadmap-progress">
+                            <div class="progress-bar" style="width: 45%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="roadmap-arrow">
+                    <i class="fas fa-arrow-left"></i>
+                </div>
+                <div class="roadmap-item advanced">
+                    <div class="roadmap-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="roadmap-content">
+                        <h3>المتقدم</h3>
+                        <p>تطوير التطبيقات والمشاريع المتقدمة</p>
+                        <div class="roadmap-progress">
+                            <div class="progress-bar" style="width: 20%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Catalog Section -->
+    <section class="course-catalog">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-book-open"></i>
+                كتالوج الدورات
+            </h2>
+            
+            <!-- Filter Tabs -->
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">جميع الدورات</button>
+                <button class="filter-tab" data-filter="kids">للأطفال</button>
+                <button class="filter-tab" data-filter="adults">للكبار</button>
+                <button class="filter-tab" data-filter="beginner">مبتدئ</button>
+                <button class="filter-tab" data-filter="intermediate">متوسط</button>
+            </div>
+
+            <!-- Course Grid -->
+            <div class="courses-grid">
+                <!-- Scratch Course for Kids -->
+                <div class="course-card" data-category="kids beginner">
+                    <div class="course-image">
+                        <i class="fas fa-cat"></i>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-level">مبتدئ</div>
+                        <h3 class="course-title">برمجة Scratch للأطفال</h3>
+                        <p class="course-description">تعلم أساسيات البرمجة بطريقة ممتعة وتفاعلية</p>
+                        <div class="course-meta">
+                            <span class="course-duration">
+                                <i class="fas fa-clock"></i>
+                                8 ساعات
+                            </span>
+                            <span class="course-lessons">
+                                <i class="fas fa-play-circle"></i>
+                                12 درس
+                            </span>
+                        </div>
+                        <div class="course-progress">
+                            <div class="progress-bar" style="width: 75%"></div>
+                            <span class="progress-text">75% مكتمل</span>
+                        </div>
+                        <a href="{{ url_for('programming.course_detail', course_id=1) }}" class="course-btn">
+                            <i class="fas fa-play"></i>
+                            متابعة التعلم
+                        </a>
+                    </div>
+                    <div class="course-status completed">
+                        <i class="fas fa-check"></i>
+                    </div>
+                </div>
+
+                <!-- Python Basics -->
+                <div class="course-card" data-category="adults beginner">
+                    <div class="course-image">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-level">مبتدئ</div>
+                        <h3 class="course-title">أساسيات Python</h3>
+                        <p class="course-description">تعلم لغة Python من الصفر حتى الاحتراف</p>
+                        <div class="course-meta">
+                            <span class="course-duration">
+                                <i class="fas fa-clock"></i>
+                                20 ساعة
+                            </span>
+                            <span class="course-lessons">
+                                <i class="fas fa-play-circle"></i>
+                                25 درس
+                            </span>
+                        </div>
+                        <div class="course-progress">
+                            <div class="progress-bar" style="width: 40%"></div>
+                            <span class="progress-text">40% مكتمل</span>
+                        </div>
+                        <a href="{{ url_for('programming.course_detail', course_id=2) }}" class="course-btn">
+                            <i class="fas fa-play"></i>
+                            ابدأ التعلم
+                        </a>
+                    </div>
+                    <div class="course-status in-progress">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="course-card" data-category="adults intermediate">
+                    <div class="course-image">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-level">متوسط</div>
+                        <h3 class="course-title">تطوير المواقع</h3>
+                        <p class="course-description">HTML, CSS, JavaScript وأساسيات تطوير الويب</p>
+                        <div class="course-meta">
+                            <span class="course-duration">
+                                <i class="fas fa-clock"></i>
+                                30 ساعة
+                            </span>
+                            <span class="course-lessons">
+                                <i class="fas fa-play-circle"></i>
+                                35 درس
+                            </span>
+                        </div>
+                        <div class="course-progress">
+                            <div class="progress-bar" style="width: 0%"></div>
+                            <span class="progress-text">لم يبدأ بعد</span>
+                        </div>
+                        <a href="{{ url_for('programming.course_detail', course_id=3) }}" class="course-btn">
+                            <i class="fas fa-lock"></i>
+                            مغلق
+                        </a>
+                    </div>
+                    <div class="course-status locked">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                </div>
+
+                <!-- Mobile App Development -->
+                <div class="course-card" data-category="adults intermediate">
+                    <div class="course-image">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-level">متوسط</div>
+                        <h3 class="course-title">تطوير التطبيقات</h3>
+                        <p class="course-description">تطوير تطبيقات الهاتف المحمول باستخدام Flutter</p>
+                        <div class="course-meta">
+                            <span class="course-duration">
+                                <i class="fas fa-clock"></i>
+                                40 ساعة
+                            </span>
+                            <span class="course-lessons">
+                                <i class="fas fa-play-circle"></i>
+                                45 درس
+                            </span>
+                        </div>
+                        <div class="course-progress">
+                            <div class="progress-bar" style="width: 0%"></div>
+                            <span class="progress-text">لم يبدأ بعد</span>
+                        </div>
+                        <a href="{{ url_for('programming.course_detail', course_id=4) }}" class="course-btn">
+                            <i class="fas fa-lock"></i>
+                            مغلق
+                        </a>
+                    </div>
+                    <div class="course-status locked">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Actions -->
+    <section class="quick-actions">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-bolt"></i>
+                إجراءات سريعة
+            </h2>
+            <div class="actions-grid">
+                <a href="{{ url_for('programming.roadmap') }}" class="action-card">
+                    <div class="action-icon">
+                        <i class="fas fa-map"></i>
+                    </div>
+                    <h3>خريطة التعلم التفصيلية</h3>
+                    <p>اكتشف المسار الكامل لتعلم البرمجة</p>
+                </a>
+                <a href="#" class="action-card">
+                    <div class="action-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>محرر الأكواد</h3>
+                    <p>اكتب وجرب أكوادك مباشرة</p>
+                </a>
+                <a href="#" class="action-card">
+                    <div class="action-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>مجتمع المبرمجين</h3>
+                    <p>انضم للمجتمع وشارك خبراتك</p>
+                </a>
+                <a href="#" class="action-card">
+                    <div class="action-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>التحديات</h3>
+                    <p>اختبر مهاراتك في التحديات البرمجية</p>
+                </a>
+            </div>
+        </div>
+    </section>
+</div>
+
+<!-- Programming Verse Specific Styles -->
+<style>
+.programming-verse {
+    background: linear-gradient(135deg, #0066ff 0%, #004db3 100%);
+    min-height: 100vh;
+}
+
+.verse-hero {
+    background: linear-gradient(135deg, rgba(0, 102, 255, 0.9) 0%, rgba(0, 77, 179, 0.9) 100%);
+    padding: 100px 0 80px;
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.verse-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+    opacity: 0.3;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+.verse-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.verse-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ffd700;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.hero-animation {
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    padding: 1.5rem;
+    border-radius: 10px;
+    font-family: 'Courier New', monospace;
+    border: 2px solid #00ff88;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+}
+
+.code-line {
+    color: #00ff88;
+    margin: 0.5rem 0;
+    animation: typewriter 4s steps(40) infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes typewriter {
+    0% { opacity: 0; }
+    50% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+.learning-path {
+    padding: 80px 0;
+    background: white;
+}
+
+.roadmap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.roadmap-item {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    min-width: 250px;
+    transition: all 0.3s ease;
+    border: 3px solid #e0e0e0;
+}
+
+.roadmap-item.active {
+    border-color: #0066ff;
+    transform: scale(1.05);
+}
+
+.roadmap-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.roadmap-icon {
+    font-size: 2.5rem;
+    color: #0066ff;
+    margin-bottom: 1rem;
+}
+
+.roadmap-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.roadmap-progress {
+    background: #f0f0f0;
+    height: 8px;
+    border-radius: 4px;
+    margin-top: 1rem;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #0066ff, #00aaff);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.roadmap-arrow {
+    font-size: 1.5rem;
+    color: #0066ff;
+}
+
+.course-catalog {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+.filter-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+}
+
+.filter-tab {
+    background: white;
+    border: 2px solid #0066ff;
+    color: #0066ff;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.filter-tab.active,
+.filter-tab:hover {
+    background: #0066ff;
+    color: white;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.course-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.course-image {
+    background: linear-gradient(135deg, #0066ff, #00aaff);
+    padding: 2rem;
+    text-align: center;
+    color: white;
+    font-size: 3rem;
+}
+
+.course-content {
+    padding: 1.5rem;
+}
+
+.course-level {
+    background: #e3f2fd;
+    color: #0066ff;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.course-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.course-description {
+    color: #666;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+.course-meta {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.course-progress {
+    margin-bottom: 1.5rem;
+}
+
+.progress-text {
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 0.5rem;
+    display: block;
+}
+
+.course-btn {
+    background: #0066ff;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.course-btn:hover {
+    background: #0052cc;
+    transform: translateY(-2px);
+}
+
+.course-status {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.course-status.completed {
+    background: #4caf50;
+}
+
+.course-status.in-progress {
+    background: #ff9800;
+}
+
+.course-status.locked {
+    background: #9e9e9e;
+}
+
+.quick-actions {
+    padding: 80px 0;
+    background: white;
+}
+
+.actions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.action-card {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.action-card:hover {
+    transform: translateY(-5px);
+    border-color: #0066ff;
+    box-shadow: 0 15px 40px rgba(0, 102, 255, 0.1);
+}
+
+.action-icon {
+    font-size: 2.5rem;
+    color: #0066ff;
+    margin-bottom: 1rem;
+}
+
+.action-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.action-card p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .verse-title {
+        font-size: 2rem;
+    }
+    
+    .hero-stats {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .roadmap {
+        flex-direction: column;
+    }
+    
+    .roadmap-arrow {
+        transform: rotate(90deg);
+    }
+    
+    .hero-animation {
+        position: static;
+        transform: none;
+        margin-top: 2rem;
+    }
+}
+</style>
+{% endblock %}

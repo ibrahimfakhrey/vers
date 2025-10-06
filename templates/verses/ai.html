@@ -1,0 +1,1178 @@
+{% extends "base.html" %}
+
+{% block title %}بوابة الذكاء الاصطناعي{% endblock %}
+
+{% block content %}
+<div class="ai-verse">
+    <!-- Hero Section -->
+    <section class="ai-hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="breadcrumb">
+                        <a href="{{ url_for('home') }}">الرئيسية</a>
+                        <i class="fas fa-chevron-left"></i>
+                        <span>بوابة الذكاء الاصطناعي</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <i class="fas fa-brain"></i>
+                        بوابة الذكاء الاصطناعي
+                    </h1>
+                    <p class="hero-subtitle">اكتشف عالم الذكاء الاصطناعي وتعلم كيفية استخدام أحدث الأدوات والتقنيات</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">أداة ذكية</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">تمرين تفاعلي</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">1000+</div>
+                            <div class="stat-label">متعلم نشط</div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-actions">
+                        <button class="btn-primary">ابدأ التعلم</button>
+                        <button class="btn-secondary">شاهد العرض التوضيحي</button>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="ai-brain-animation">
+                        <div class="brain-core">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="neural-network">
+                            <div class="node node-1"></div>
+                            <div class="node node-2"></div>
+                            <div class="node node-3"></div>
+                            <div class="node node-4"></div>
+                            <div class="node node-5"></div>
+                            <div class="node node-6"></div>
+                            <div class="connection conn-1"></div>
+                            <div class="connection conn-2"></div>
+                            <div class="connection conn-3"></div>
+                            <div class="connection conn-4"></div>
+                            <div class="connection conn-5"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Tools Section -->
+    <section class="ai-tools">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-robot"></i>
+                    الأدوات الذكية التفاعلية
+                </h2>
+                <p class="section-subtitle">جرب أحدث أدوات الذكاء الاصطناعي واكتشف إمكانياتها اللامحدودة</p>
+            </div>
+            
+            <div class="tools-filter">
+                <button class="filter-btn active" data-filter="all">جميع الأدوات</button>
+                <button class="filter-btn" data-filter="text">معالجة النصوص</button>
+                <button class="filter-btn" data-filter="image">معالجة الصور</button>
+                <button class="filter-btn" data-filter="voice">معالجة الصوت</button>
+                <button class="filter-btn" data-filter="analysis">التحليل والتنبؤ</button>
+            </div>
+            
+            <div class="tools-grid">
+                <div class="tool-card" data-category="text">
+                    <div class="tool-header">
+                        <div class="tool-icon">
+                            <i class="fas fa-comment-dots"></i>
+                        </div>
+                        <div class="tool-status">
+                            <span class="status-badge new">جديد</span>
+                        </div>
+                    </div>
+                    <div class="tool-content">
+                        <h3 class="tool-title">مولد النصوص الذكي</h3>
+                        <p class="tool-description">أنشئ محتوى إبداعي ومقالات باستخدام الذكاء الاصطناعي</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">كتابة إبداعية</span>
+                            <span class="feature-tag">ترجمة فورية</span>
+                            <span class="feature-tag">تلخيص النصوص</span>
+                        </div>
+                        <div class="tool-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>2.5k مستخدم</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tool-actions">
+                        <button class="btn-tool-primary">جرب الآن</button>
+                        <button class="btn-tool-secondary">تعلم المزيد</button>
+                    </div>
+                </div>
+
+                <div class="tool-card" data-category="image">
+                    <div class="tool-header">
+                        <div class="tool-icon">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="tool-status">
+                            <span class="status-badge popular">الأكثر شعبية</span>
+                        </div>
+                    </div>
+                    <div class="tool-content">
+                        <h3 class="tool-title">مولد الصور بالذكاء الاصطناعي</h3>
+                        <p class="tool-description">أنشئ صوراً مذهلة من الوصف النصي باستخدام تقنيات متقدمة</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">إنشاء صور</span>
+                            <span class="feature-tag">تحرير ذكي</span>
+                            <span class="feature-tag">أنماط متعددة</span>
+                        </div>
+                        <div class="tool-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>5.2k مستخدم</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tool-actions">
+                        <button class="btn-tool-primary">جرب الآن</button>
+                        <button class="btn-tool-secondary">تعلم المزيد</button>
+                    </div>
+                </div>
+
+                <div class="tool-card" data-category="voice">
+                    <div class="tool-header">
+                        <div class="tool-icon">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <div class="tool-status">
+                            <span class="status-badge">متاح</span>
+                        </div>
+                    </div>
+                    <div class="tool-content">
+                        <h3 class="tool-title">محول الصوت إلى نص</h3>
+                        <p class="tool-description">حول التسجيلات الصوتية إلى نصوص مكتوبة بدقة عالية</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">تحويل فوري</span>
+                            <span class="feature-tag">لغات متعددة</span>
+                            <span class="feature-tag">دقة عالية</span>
+                        </div>
+                        <div class="tool-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>1.8k مستخدم</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tool-actions">
+                        <button class="btn-tool-primary">جرب الآن</button>
+                        <button class="btn-tool-secondary">تعلم المزيد</button>
+                    </div>
+                </div>
+
+                <div class="tool-card" data-category="analysis">
+                    <div class="tool-header">
+                        <div class="tool-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="tool-status">
+                            <span class="status-badge">متاح</span>
+                        </div>
+                    </div>
+                    <div class="tool-content">
+                        <h3 class="tool-title">محلل البيانات الذكي</h3>
+                        <p class="tool-description">حلل البيانات واحصل على رؤى قيمة باستخدام الذكاء الاصطناعي</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">تحليل متقدم</span>
+                            <span class="feature-tag">تنبؤات دقيقة</span>
+                            <span class="feature-tag">تقارير تفاعلية</span>
+                        </div>
+                        <div class="tool-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>3.1k مستخدم</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.6</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tool-actions">
+                        <button class="btn-tool-primary">جرب الآن</button>
+                        <button class="btn-tool-secondary">تعلم المزيد</button>
+                    </div>
+                </div>
+
+                <div class="tool-card" data-category="text">
+                    <div class="tool-header">
+                        <div class="tool-icon">
+                            <i class="fas fa-language"></i>
+                        </div>
+                        <div class="tool-status">
+                            <span class="status-badge">متاح</span>
+                        </div>
+                    </div>
+                    <div class="tool-content">
+                        <h3 class="tool-title">المترجم الذكي</h3>
+                        <p class="tool-description">ترجم النصوص بين أكثر من 100 لغة بدقة وسرعة فائقة</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">100+ لغة</span>
+                            <span class="feature-tag">ترجمة فورية</span>
+                            <span class="feature-tag">حفظ السياق</span>
+                        </div>
+                        <div class="tool-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>4.3k مستخدم</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tool-actions">
+                        <button class="btn-tool-primary">جرب الآن</button>
+                        <button class="btn-tool-secondary">تعلم المزيد</button>
+                    </div>
+                </div>
+
+                <div class="tool-card" data-category="image">
+                    <div class="tool-header">
+                        <div class="tool-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="tool-status">
+                            <span class="status-badge beta">تجريبي</span>
+                        </div>
+                    </div>
+                    <div class="tool-content">
+                        <h3 class="tool-title">محلل الصور الذكي</h3>
+                        <p class="tool-description">اكتشف محتوى الصور وحلل العناصر البصرية تلقائياً</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">تحليل المحتوى</span>
+                            <span class="feature-tag">كشف الكائنات</span>
+                            <span class="feature-tag">وصف تلقائي</span>
+                        </div>
+                        <div class="tool-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>1.2k مستخدم</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.5</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tool-actions">
+                        <button class="btn-tool-primary">جرب الآن</button>
+                        <button class="btn-tool-secondary">تعلم المزيد</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Practice Section -->
+    <section class="practice-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-hands-helping"></i>
+                    التمارين التفاعلية
+                </h2>
+                <p class="section-subtitle">طبق ما تعلمته من خلال تمارين عملية ومشاريع حقيقية</p>
+            </div>
+            
+            <div class="practice-tabs">
+                <button class="tab-btn active" data-tab="beginner">مبتدئ</button>
+                <button class="tab-btn" data-tab="intermediate">متوسط</button>
+                <button class="tab-btn" data-tab="advanced">متقدم</button>
+            </div>
+            
+            <div class="practice-content">
+                <div class="tab-content active" id="beginner">
+                    <div class="practice-grid">
+                        <div class="practice-card">
+                            <div class="practice-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h3>بناء أول روبوت محادثة</h3>
+                            <p>تعلم كيفية إنشاء روبوت محادثة بسيط باستخدام أدوات الذكاء الاصطناعي</p>
+                            <div class="practice-meta">
+                                <span><i class="fas fa-clock"></i> 30 دقيقة</span>
+                                <span><i class="fas fa-signal"></i> سهل</span>
+                            </div>
+                            <button class="btn-practice">ابدأ التمرين</button>
+                        </div>
+                        
+                        <div class="practice-card">
+                            <div class="practice-icon">
+                                <i class="fas fa-image"></i>
+                            </div>
+                            <h3>تصنيف الصور التلقائي</h3>
+                            <p>اكتشف كيفية تدريب نموذج لتصنيف الصور تلقائياً</p>
+                            <div class="practice-meta">
+                                <span><i class="fas fa-clock"></i> 45 دقيقة</span>
+                                <span><i class="fas fa-signal"></i> سهل</span>
+                            </div>
+                            <button class="btn-practice">ابدأ التمرين</button>
+                        </div>
+                        
+                        <div class="practice-card">
+                            <div class="practice-icon">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <h3>تحليل المشاعر في النصوص</h3>
+                            <p>تعلم كيفية تحليل المشاعر في التعليقات والنصوص</p>
+                            <div class="practice-meta">
+                                <span><i class="fas fa-clock"></i> 40 دقيقة</span>
+                                <span><i class="fas fa-signal"></i> سهل</span>
+                            </div>
+                            <button class="btn-practice">ابدأ التمرين</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="intermediate">
+                    <div class="practice-grid">
+                        <div class="practice-card">
+                            <div class="practice-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3>شبكة عصبية للتنبؤ</h3>
+                            <p>ابني شبكة عصبية للتنبؤ بالأسعار والاتجاهات</p>
+                            <div class="practice-meta">
+                                <span><i class="fas fa-clock"></i> 90 دقيقة</span>
+                                <span><i class="fas fa-signal"></i> متوسط</span>
+                            </div>
+                            <button class="btn-practice">ابدأ التمرين</button>
+                        </div>
+                        
+                        <div class="practice-card">
+                            <div class="practice-icon">
+                                <i class="fas fa-language"></i>
+                            </div>
+                            <h3>معالجة اللغة الطبيعية</h3>
+                            <p>طور نظام لفهم ومعالجة النصوص العربية</p>
+                            <div class="practice-meta">
+                                <span><i class="fas fa-clock"></i> 120 دقيقة</span>
+                                <span><i class="fas fa-signal"></i> متوسط</span>
+                            </div>
+                            <button class="btn-practice">ابدأ التمرين</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="advanced">
+                    <div class="practice-grid">
+                        <div class="practice-card">
+                            <div class="practice-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h3>نظام توصيات ذكي</h3>
+                            <p>ابني نظام توصيات متقدم باستخدام التعلم العميق</p>
+                            <div class="practice-meta">
+                                <span><i class="fas fa-clock"></i> 180 دقيقة</span>
+                                <span class="difficulty-hard"><i class="fas fa-signal"></i> صعب</span>
+                            </div>
+                            <button class="btn-practice">ابدأ التمرين</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Resources -->
+    <section class="resources-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-download"></i>
+                    الموارد التعليمية
+                </h2>
+                <p class="section-subtitle">حمل الموارد والأدلة المجانية لتعميق فهمك للذكاء الاصطناعي</p>
+            </div>
+            
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="resource-content">
+                        <h3>دليل المبتدئين للذكاء الاصطناعي</h3>
+                        <p>دليل شامل يغطي أساسيات الذكاء الاصطناعي والتعلم الآلي</p>
+                        <div class="resource-meta">
+                            <span>PDF • 45 صفحة</span>
+                            <span>2.3k تحميل</span>
+                        </div>
+                    </div>
+                    <button class="btn-download">
+                        <i class="fas fa-download"></i>
+                        تحميل
+                    </button>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="resource-content">
+                        <h3>أمثلة الكود العملية</h3>
+                        <p>مجموعة من أمثلة الكود الجاهزة للاستخدام في مشاريعك</p>
+                        <div class="resource-meta">
+                            <span>ZIP • 15 مشروع</span>
+                            <span>1.8k تحميل</span>
+                        </div>
+                    </div>
+                    <button class="btn-download">
+                        <i class="fas fa-download"></i>
+                        تحميل
+                    </button>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="resource-content">
+                        <h3>سلسلة فيديوهات تعليمية</h3>
+                        <p>مجموعة فيديوهات تشرح المفاهيم الأساسية بطريقة مبسطة</p>
+                        <div class="resource-meta">
+                            <span>MP4 • 12 فيديو</span>
+                            <span>3.5k مشاهدة</span>
+                        </div>
+                    </div>
+                    <button class="btn-download">
+                        <i class="fas fa-play"></i>
+                        مشاهدة
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<style>
+.ai-verse {
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+.ai-hero {
+    background: linear-gradient(135deg, #8c29d9, #b366e8);
+    color: white;
+    padding: 4rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.ai-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+    opacity: 0.3;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.breadcrumb {
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+}
+
+.breadcrumb a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: white;
+}
+
+.breadcrumb i {
+    margin: 0 0.5rem;
+    font-size: 0.8rem;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: white;
+    color: #8c29d9;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: #8c29d9;
+}
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ai-brain-animation {
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+
+.brain-core {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 4rem;
+    color: white;
+    animation: pulse 2s infinite;
+}
+
+.neural-network {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.node {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: white;
+    border-radius: 50%;
+    animation: nodeGlow 3s infinite;
+}
+
+.node-1 { top: 20%; left: 30%; animation-delay: 0s; }
+.node-2 { top: 30%; right: 20%; animation-delay: 0.5s; }
+.node-3 { bottom: 30%; left: 20%; animation-delay: 1s; }
+.node-4 { bottom: 20%; right: 30%; animation-delay: 1.5s; }
+.node-5 { top: 50%; left: 10%; animation-delay: 2s; }
+.node-6 { top: 50%; right: 10%; animation-delay: 2.5s; }
+
+.connection {
+    position: absolute;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, white, transparent);
+    animation: connectionFlow 4s infinite;
+}
+
+.conn-1 {
+    top: 25%;
+    left: 35%;
+    width: 30%;
+    transform: rotate(15deg);
+    animation-delay: 0s;
+}
+
+.conn-2 {
+    top: 45%;
+    left: 15%;
+    width: 25%;
+    transform: rotate(-30deg);
+    animation-delay: 1s;
+}
+
+.conn-3 {
+    bottom: 35%;
+    left: 25%;
+    width: 35%;
+    transform: rotate(45deg);
+    animation-delay: 2s;
+}
+
+.conn-4 {
+    bottom: 25%;
+    right: 35%;
+    width: 30%;
+    transform: rotate(-15deg);
+    animation-delay: 3s;
+}
+
+.conn-5 {
+    top: 50%;
+    left: 15%;
+    width: 70%;
+    animation-delay: 0.5s;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.1); }
+}
+
+@keyframes nodeGlow {
+    0%, 100% { opacity: 0.6; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes connectionFlow {
+    0% { opacity: 0; }
+    50% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+.ai-tools {
+    padding: 4rem 0;
+    background: white;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.tools-filter {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 0.8rem 1.5rem;
+    border: 2px solid #8c29d9;
+    background: transparent;
+    color: #8c29d9;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: #8c29d9;
+    color: white;
+}
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.tool-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.tool-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(140, 41, 217, 0.2);
+    border-color: #8c29d9;
+}
+
+.tool-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.tool-icon {
+    font-size: 3rem;
+    color: #8c29d9;
+}
+
+.status-badge {
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.status-badge.new {
+    background: #e8f5e8;
+    color: #4caf50;
+}
+
+.status-badge.popular {
+    background: #fff3e0;
+    color: #ff9800;
+}
+
+.status-badge.beta {
+    background: #e3f2fd;
+    color: #2196f3;
+}
+
+.status-badge:not(.new):not(.popular):not(.beta) {
+    background: #f0f0f0;
+    color: #666;
+}
+
+.tool-title {
+    font-size: 1.4rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.tool-description {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.tool-features {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+}
+
+.feature-tag {
+    background: #f3e8ff;
+    color: #8c29d9;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.tool-stats {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.stat {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.tool-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-tool-primary, .btn-tool-secondary {
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-tool-primary {
+    background: #8c29d9;
+    color: white;
+    flex: 1;
+}
+
+.btn-tool-primary:hover {
+    background: #7a24c4;
+    transform: translateY(-2px);
+}
+
+.btn-tool-secondary {
+    background: transparent;
+    color: #8c29d9;
+    border: 2px solid #8c29d9;
+}
+
+.btn-tool-secondary:hover {
+    background: #8c29d9;
+    color: white;
+}
+
+.practice-section {
+    padding: 4rem 0;
+    background: #f8f9fa;
+}
+
+.practice-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.tab-btn {
+    padding: 1rem 2rem;
+    border: 2px solid #8c29d9;
+    background: transparent;
+    color: #8c29d9;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+    background: #8c29d9;
+    color: white;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.practice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.practice-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.practice-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(140, 41, 217, 0.15);
+}
+
+.practice-icon {
+    font-size: 3rem;
+    color: #8c29d9;
+    margin-bottom: 1.5rem;
+}
+
+.practice-card h3 {
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.practice-card p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.practice-meta {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.difficulty-hard {
+    color: #f44336;
+}
+
+.btn-practice {
+    background: #8c29d9;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.btn-practice:hover {
+    background: #7a24c4;
+    transform: translateY(-2px);
+}
+
+.resources-section {
+    padding: 4rem 0;
+    background: white;
+}
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.resource-card {
+    background: #f8f9fa;
+    border-radius: 20px;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    transition: all 0.3s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.resource-icon {
+    font-size: 3rem;
+    color: #8c29d9;
+    min-width: 60px;
+}
+
+.resource-content {
+    flex: 1;
+}
+
+.resource-content h3 {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.resource-content p {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+.resource-meta {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.8rem;
+    color: #999;
+}
+
+.btn-download {
+    background: #8c29d9;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btn-download:hover {
+    background: #7a24c4;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+        justify-content: center;
+    }
+    
+    .hero-stats {
+        justify-content: center;
+    }
+    
+    .hero-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .ai-brain-animation {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .brain-core {
+        font-size: 3rem;
+    }
+    
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .practice-meta {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .resource-card {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Filter functionality
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const toolCards = document.querySelectorAll('.tool-card');
+    
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            // Remove active class from all buttons
+            filterBtns.forEach(b => b.classList.remove('active'));
+            // Add active class to clicked button
+            btn.classList.add('active');
+            
+            const filter = btn.dataset.filter;
+            
+            toolCards.forEach(card => {
+                if (filter === 'all' || card.dataset.category === filter) {
+                    card.style.display = 'block';
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, 100);
+                } else {
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(20px)';
+                    setTimeout(() => {
+                        card.style.display = 'none';
+                    }, 300);
+                }
+            });
+        });
+    });
+    
+    // Tab functionality
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabContents = document.querySelectorAll('.tab-content');
+    
+    tabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            // Remove active class from all buttons and contents
+            tabBtns.forEach(b => b.classList.remove('active'));
+            tabContents.forEach(c => c.classList.remove('active'));
+            
+            // Add active class to clicked button
+            btn.classList.add('active');
+            
+            // Show corresponding content
+            const tabId = btn.dataset.tab;
+            document.getElementById(tabId).classList.add('active');
+        });
+    });
+});
+</script>
+{% endblock %}

@@ -1,0 +1,482 @@
+{% extends "base.html" %}
+
+{% block title %}شلبي فيرس - الصفحة الرئيسية{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/index-styles.css') }}">
+{% endblock %}
+
+{% block extra_js %}
+    <script src="{{ url_for('static', filename='js/gates-animation.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/gates.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/ai-text-animation.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/handwriting-animation.js') }}"></script>
+{% endblock %}
+
+{% block content %}
+<div class="hero-section">
+    <div class="hero-background">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+        <div class="gradient-overlay"></div>
+    </div>
+    
+    <div class="hero-content">
+        <div class="hero-text">
+            <h1 class="hero-title">
+                <span style="font-size:20px; color:white; font-family:'Segoe UI', Tahoma, sans-serif;">
+  مرحباً بك في
+</span>
+                <span class="title-highlight tech-glitch handwriting-text">شلبي فيرس</span>
+                <span class="title-subtitle tech-typewriter handwriting-text" data-text="بوابتك إلى عالم التكنولوجيا والتعليم">بوابتك إلى عالم التكنولوجيا والتعليم</span>
+            </h1>
+            <p class="hero-description">
+                <span class="description-part" data-delay="0">منصة تعليمية تفاعلية مصممة خصيصاً للمتحدثين بالعربية،</span>
+                <span class="description-part ai-highlight tech-matrix" data-delay="1">حيث يلتقي الذكاء الاصطناعي</span>
+                <span class="description-part" data-delay="2">مع التعليم الحديث لنقدم لك</span>
+                <span class="description-part ai-emphasis tech-pulse" data-delay="3">تجربة تعلم ذكية ومؤثرة</span>
+                <span class="ai-particles tech-particles">
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle tech-binary">01</span>
+                    <span class="particle tech-binary">10</span>
+                </span>
+            </p>
+            <div class="hero-cta">
+                <button class="cta-primary enhanced-btn" onclick="scrollToGates()">
+                    <span class="btn-bg"></span>
+                    <span class="btn-content">
+                        <i class="fas fa-rocket"></i>
+                        ابدأ رحلتك الآن
+                    </span>
+                    <span class="btn-particles">
+                        <span class="btn-particle"></span>
+                        <span class="btn-particle"></span>
+                        <span class="btn-particle"></span>
+                    </span>
+                </button>
+                <button class="cta-secondary enhanced-btn" onclick="scrollToBenefits()">
+                    <span class="btn-bg"></span>
+                    <span class="btn-content">
+                        <i class="fas fa-info-circle"></i>
+                        تعرف أكثر
+                    </span>
+                    <span class="btn-glow"></span>
+                </button>
+            </div>
+        </div>
+        
+        <div class="hero-visual">
+            <div class="gates-preview-animation">
+                <div class="central-hub">
+                    <div class="hub-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="hub-text">شلبي فيرس</div>
+                </div>
+                
+                <div class="floating-gates">
+                    <div class="gate-mini programming-gate-mini" data-gate="programming">
+                        <div class="gate-mini-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="gate-mini-title">البرمجة</div>
+                        <div class="gate-mini-glow"></div>
+                    </div>
+                    
+                    <div class="gate-mini ai-gate-mini" data-gate="ai">
+                        <div class="gate-mini-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="gate-mini-title">الذكاء الاصطناعي</div>
+                        <div class="gate-mini-glow"></div>
+                    </div>
+                    
+                    <div class="gate-mini security-gate-mini" data-gate="security">
+                        <div class="gate-mini-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="gate-mini-title">الأمان</div>
+                        <div class="gate-mini-glow"></div>
+                    </div>
+                    
+                    <div class="gate-mini productivity-gate-mini" data-gate="productivity">
+                        <div class="gate-mini-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="gate-mini-title">الإنتاجية</div>
+                        <div class="gate-mini-glow"></div>
+                    </div>
+                </div>
+                
+                <div class="connection-particles">
+                    <div class="particle particle-1"></div>
+                    <div class="particle particle-2"></div>
+                    <div class="particle particle-3"></div>
+                    <div class="particle particle-4"></div>
+                    <div class="particle particle-5"></div>
+                    <div class="particle particle-6"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Benefits Section -->
+<div class="benefits-section" id="benefits">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">الفوائد وما الذي ستتعلمه معنا</h2>
+            <p class="section-subtitle">اكتشف كيف ستغير شلبي فيرس طريقة تعلمك وتطور مهاراتك التقنية</p>
+        </div>
+        
+        <div class="benefits-grid">
+            <div class="benefit-card programming-benefit">
+                <div class="benefit-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h3 class="benefit-title">تعلم البرمجة خطوة بخطوة</h3>
+                <p class="benefit-description">بأسلوب حديث وتفاعلي يناسب جميع المستويات من المبتدئين إلى المحترفين</p>
+                <div class="benefit-features">
+                    <span class="feature-tag">سكراتش للأطفال</span>
+                    <span class="feature-tag">بايثون للمبتدئين</span>
+                    <span class="feature-tag">مشاريع عملية</span>
+                </div>
+            </div>
+            
+            <div class="benefit-card ai-benefit">
+                <div class="benefit-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3 class="benefit-title">اكتشاف أدوات الذكاء الاصطناعي</h3>
+                <p class="benefit-description">وتطبيقها في حياتك اليومية لتحسين إنتاجيتك وحل المشكلات بطرق ذكية</p>
+                <div class="benefit-features">
+                    <span class="feature-tag">أدوات تفاعلية</span>
+                    <span class="feature-tag">تطبيقات عملية</span>
+                    <span class="feature-tag">مشاريع ذكية</span>
+                </div>
+            </div>
+            
+            <div class="benefit-card security-benefit">
+                <div class="benefit-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3 class="benefit-title">نصائح ومهارات الحماية الرقمية</h3>
+                <p class="benefit-description">لحماية نفسك وعائلتك على الإنترنت والتعامل الآمن مع التكنولوجيا</p>
+                <div class="benefit-features">
+                    <span class="feature-tag">نصائح أمنية</span>
+                    <span class="feature-tag">اختبارات تقييم</span>
+                    <span class="feature-tag">أفضل الممارسات</span>
+                </div>
+            </div>
+            
+            <div class="benefit-card productivity-benefit">
+                <div class="benefit-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3 class="benefit-title">طرق فعّالة لزيادة الإنتاجية</h3>
+                <p class="benefit-description">وتنظيم وقتك باستخدام أدوات تقنية حديثة ومجربة</p>
+                <div class="benefit-features">
+                    <span class="feature-tag">نصائح عملية</span>
+                    <span class="feature-tag">متابع العادات</span>
+                    <span class="feature-tag">اقتباسات ملهمة</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="gates-container" id="gates">
+    <div class="cosmic-particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+    <div class="gates-grid">
+        
+        <!-- بوابة البرمجة -->
+        <div class="gate programming-gate" data-verse="programming">
+            <div class="gate-background">
+                <div class="gate-doors">
+                    <div class="door door-left">
+                        <div class="door-handle"></div>
+                    </div>
+                    <div class="door door-right">
+                        <div class="door-handle"></div>
+                    </div>
+                </div>
+                
+                <div class="gate-content">
+                    <div class="gate-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h2 class="gate-title">بوابة البرمجة</h2>
+                    <p class="gate-description">تعلم البرمجة من الصفر إلى الاحتراف</p>
+                    <div class="gate-features">
+                        <span class="feature">سكراتش للأطفال</span>
+                        <span class="feature">بايثون للمبتدئين</span>
+                        <span class="feature">مشاريع عملية</span>
+                    </div>
+                </div>
+                
+                <div class="gate-glow"></div>
+            </div>
+            <a href="{{ url_for('programming.index') }}" class="gate-link">ادخل البوابة</a>
+        </div>
+
+        <!-- بوابة الذكاء الاصطناعي -->
+        <div class="gate ai-gate" data-verse="ai">
+            <div class="gate-background">
+                <div class="gate-doors">
+                    <div class="door door-left">
+                        <div class="door-handle"></div>
+                    </div>
+                    <div class="door door-right">
+                        <div class="door-handle"></div>
+                    </div>
+                </div>
+                
+                <div class="gate-content">
+                    <div class="gate-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h2 class="gate-title">بوابة الذكاء الاصطناعي</h2>
+                    <p class="gate-description">اكتشف عالم الذكاء الاصطناعي</p>
+                    <div class="gate-features">
+                        <span class="feature">أدوات تفاعلية</span>
+                        <span class="feature">تطبيقات عملية</span>
+                        <span class="feature">مشاريع ذكية</span>
+                    </div>
+                </div>
+                
+                <div class="gate-glow"></div>
+            </div>
+            <a href="{{ url_for('ai.index') }}" class="gate-link">ادخل البوابة</a>
+        </div>
+
+        <!-- بوابة الأمان -->
+        <div class="gate security-gate" data-verse="security">
+            <div class="gate-background">
+                <div class="gate-doors">
+                    <div class="door door-left">
+                        <div class="door-handle"></div>
+                    </div>
+                    <div class="door door-right">
+                        <div class="door-handle"></div>
+                    </div>
+                </div>
+                
+                <div class="gate-content">
+                    <div class="gate-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h2 class="gate-title">بوابة الأمان</h2>
+                    <p class="gate-description">احم نفسك في العالم الرقمي</p>
+                    <div class="gate-features">
+                        <span class="feature">نصائح أمنية</span>
+                        <span class="feature">اختبارات تقييم</span>
+                        <span class="feature">أفضل الممارسات</span>
+                    </div>
+                </div>
+                
+                <div class="gate-glow"></div>
+            </div>
+            <a href="{{ url_for('security.index') }}" class="gate-link">ادخل البوابة</a>
+        </div>
+
+        <!-- بوابة الإنتاجية -->
+        <div class="gate productivity-gate" data-verse="productivity">
+            <div class="gate-background">
+                <div class="gate-doors">
+                    <div class="door door-left">
+                        <div class="door-handle"></div>
+                    </div>
+                    <div class="door door-right">
+                        <div class="door-handle"></div>
+                    </div>
+                </div>
+                
+                <div class="gate-content">
+                    <div class="gate-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h2 class="gate-title">بوابة الإنتاجية</h2>
+                    <p class="gate-description">طور مهاراتك في الإنتاجية</p>
+                    <div class="gate-features">
+                        <span class="feature">نصائح عملية</span>
+                        <span class="feature">متابع العادات</span>
+                        <span class="feature">اقتباسات ملهمة</span>
+                    </div>
+                </div>
+                
+                <div class="gate-glow"></div>
+            </div>
+            <a href="{{ url_for('productivity.index') }}" class="gate-link">ادخل البوابة</a>
+        </div>
+
+    </div>
+</div>
+
+<!-- Learning Paths Preview Section -->
+<div class="learning-paths-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">مسارات التعلم المتاحة</h2>
+            <p class="section-subtitle">اختر المسار الذي يناسب اهتماماتك وابدأ رحلة التعلم</p>
+        </div>
+        
+        <div class="paths-grid">
+            <div class="path-card programming-path">
+                <div class="path-header">
+                    <div class="path-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="path-title">بوابة البرمجة</h3>
+                </div>
+                <div class="path-content">
+                    <p class="path-description">مسار من الصفر إلى تعلم Python وبرمجة التطبيقات</p>
+                    <div class="path-checklist">
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>أساسيات البرمجة</span>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>لغة Python</span>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>مشاريع عملية</span>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>تطوير التطبيقات</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="path-card ai-path">
+                <div class="path-header">
+                    <div class="path-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="path-title">بوابة الذكاء الاصطناعي</h3>
+                </div>
+                <div class="path-content">
+                    <p class="path-description">دروس عملية عن أساسيات الذكاء واستخدام الأدوات</p>
+                    <div class="path-checklist">
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>مفاهيم الذكاء الاصطناعي</span>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>أدوات الذكاء الاصطناعي</span>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>تطبيقات عملية</span>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>مشاريع ذكية</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="path-card security-path">
+                <div class="path-header">
+                    <div class="path-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="path-title">بوابة الأمان</h3>
+                </div>
+                <div class="path-content">
+                    <p class="path-description">خطوات ونصائح سهلة لحماية نفسك رقمياً</p>
+                    <div class="path-checklist">
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>أساسيات الأمان الرقمي</span>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>حماية البيانات</span>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>التصفح الآمن</span>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>أفضل الممارسات</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="path-card productivity-path">
+                <div class="path-header">
+                    <div class="path-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="path-title">بوابة الإنتاجية</h3>
+                </div>
+                <div class="path-content">
+                    <p class="path-description">دروس لتنظيم الوقت وزيادة الإنتاجية بشكل رقمي</p>
+                    <div class="path-checklist">
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>إدارة الوقت</span>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>أدوات الإنتاجية</span>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>تكوين العادات</span>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>التحفيز والإلهام</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="intro-section">
+    <div class="intro-content">
+        <h2>ما هو شلبي فيرس؟</h2>
+        <p>منصة تعليمية تفاعلية مصممة خصيصاً للمتحدثين بالعربية. نقدم محتوى تعليمي عالي الجودة في أربع مجالات رئيسية: البرمجة، الذكاء الاصطناعي، الأمان الرقمي، والإنتاجية.</p>
+        
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">4</div>
+                <div class="stat-label">بوابات تعليمية</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">محتوى عربي</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">∞</div>
+                <div class="stat-label">إمكانيات التعلم</div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

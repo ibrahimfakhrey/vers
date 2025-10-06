@@ -1,0 +1,396 @@
+/* أنماط البوابات المتحركة - Gates Animation Styles */
+
+.gates-container {
+    padding: var(--spacing-xl) 0;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-lg);
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+    justify-items: center;
+}
+
+/* تصميم البوابة الأساسي */
+.gate {
+    position: relative;
+    width: 300px;
+    height: 400px;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: var(--transition-slow);
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+
+.gate:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.gate-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: var(--spacing-lg);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* أبواب البوابة */
+.gate-doors {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+}
+
+.door {
+    width: 50%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    transform-origin: center;
+}
+
+.door-left {
+    background: linear-gradient(45deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.05));
+    border-right: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.door-right {
+    background: linear-gradient(-45deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.05));
+    border-left: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.door-handle {
+    position: absolute;
+    top: 50%;
+    width: 12px;
+    height: 12px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    transform: translateY(-50%);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.door-left .door-handle {
+    right: 20px;
+}
+
+.door-right .door-handle {
+    left: 20px;
+}
+
+/* محتوى البوابة */
+.gate-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.6s ease 0.3s;
+}
+
+.gate:hover .gate-content {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gate-icon {
+    font-size: 4rem;
+    margin-bottom: var(--spacing-md);
+    animation: pulse 2s infinite;
+}
+
+.gate-title {
+    font-size: 1.8rem;
+    margin-bottom: var(--spacing-sm);
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.gate-description {
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-md);
+    opacity: 0.9;
+    line-height: 1.4;
+}
+
+.gate-features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    margin-bottom: var(--spacing-md);
+}
+
+.feature {
+    background: rgba(255, 255, 255, 0.2);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: 20px;
+    font-size: 0.9rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* توهج البوابة */
+.gate-glow {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    right: -50%;
+    bottom: -50%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    pointer-events: none;
+}
+
+.gate:hover .gate-glow {
+    opacity: 1;
+}
+
+/* رابط البوابة */
+.gate-link {
+    position: absolute;
+    bottom: var(--spacing-lg);
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255, 255, 255, 0.9);
+    color: var(--primary-color);
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border-radius: 25px;
+    font-weight: 600;
+    opacity: 1;
+    transition: all 0.4s ease 0.5s;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    z-index: 3;
+}
+
+.gate:hover .gate-link {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-5px);
+}
+
+.gate-link:hover {
+    background: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* تحريك فتح الأبواب */
+.gate:hover .door-left {
+    transform: rotateY(-45deg) translateX(-20px);
+}
+
+.gate:hover .door-right {
+    transform: rotateY(45deg) translateX(20px);
+}
+
+/* ألوان البوابات المختلفة */
+
+/* بوابة البرمجة - أزرق */
+.programming-gate .gate-background {
+    background: linear-gradient(135deg, var(--programming-color), var(--programming-light));
+}
+
+.programming-gate .door {
+    background: linear-gradient(135deg, 
+        rgba(0, 102, 255, 0.8), 
+        rgba(77, 148, 255, 0.6));
+}
+
+.programming-gate .gate-link:hover {
+    color: var(--programming-color);
+}
+
+/* بوابة الذكاء الاصطناعي - بنفسجي */
+.ai-gate .gate-background {
+    background: linear-gradient(135deg, var(--ai-color), var(--ai-light));
+}
+
+.ai-gate .door {
+    background: linear-gradient(135deg, 
+        rgba(140, 41, 217, 0.8), 
+        rgba(179, 102, 230, 0.6));
+}
+
+.ai-gate .gate-link:hover {
+    color: var(--ai-color);
+}
+
+/* بوابة الأمان - أخضر */
+.security-gate .gate-background {
+    background: linear-gradient(135deg, var(--security-color), var(--security-light));
+}
+
+.security-gate .door {
+    background: linear-gradient(135deg, 
+        rgba(0, 102, 0, 0.8), 
+        rgba(77, 153, 77, 0.6));
+}
+
+.security-gate .gate-link:hover {
+    color: var(--security-color);
+}
+
+/* بوابة الإنتاجية - برتقالي */
+.productivity-gate .gate-background {
+    background: linear-gradient(135deg, var(--productivity-color), var(--productivity-light));
+}
+
+.productivity-gate .door {
+    background: linear-gradient(135deg, 
+        rgba(255, 165, 0, 0.8), 
+        rgba(255, 215, 0, 0.6));
+}
+
+.productivity-gate .gate-link:hover {
+    color: var(--productivity-color);
+}
+
+/* تأثيرات إضافية للبوابات */
+.gate::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, 
+        transparent 30%, 
+        rgba(255, 255, 255, 0.1) 50%, 
+        transparent 70%);
+    transform: translateX(-100%);
+    transition: transform 0.8s ease;
+    z-index: 1;
+}
+
+.gate:hover::before {
+    transform: translateX(100%);
+}
+
+/* جسيمات متحركة في الخلفية */
+.gate::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.1) 2px, transparent 2px),
+        radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+        radial-gradient(circle at 40% 60%, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+    background-size: 50px 50px, 30px 30px, 70px 70px;
+    animation: float 6s ease-in-out infinite;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+}
+
+.gate:hover::after {
+    opacity: 1;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* التصميم المتجاوب للبوابات */
+@media (max-width: 768px) {
+    .gates-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+        padding: 0 var(--spacing-sm);
+    }
+    
+    .gate {
+        height: 350px;
+    }
+    
+    .gate-icon {
+        font-size: 3rem;
+    }
+    
+    .gate-title {
+        font-size: 1.5rem;
+    }
+    
+    .gate-description {
+        font-size: 1rem;
+    }
+    
+    .feature {
+        font-size: 0.8rem;
+        padding: 4px 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gate {
+        height: 300px;
+    }
+    
+    .gate-background {
+        padding: var(--spacing-md);
+    }
+    
+    .gate-icon {
+        font-size: 2.5rem;
+    }
+    
+    .gate-title {
+        font-size: 1.3rem;
+    }
+    
+    .gate-features {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* تأثير الدخول للبوابات */
+.gate {
+    animation: gateEntrance 0.8s ease forwards;
+}
+
+.gate:nth-child(1) { animation-delay: 0.1s; }
+.gate:nth-child(2) { animation-delay: 0.2s; }
+.gate:nth-child(3) { animation-delay: 0.3s; }
+.gate:nth-child(4) { animation-delay: 0.4s; }
+
+@keyframes gateEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(50px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}

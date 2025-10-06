@@ -1,0 +1,907 @@
+{% extends "base.html" %}
+
+{% block title %}خريطة التعلم - بوابة البرمجة{% endblock %}
+
+{% block content %}
+<div class="roadmap-container">
+    <!-- Header -->
+    <section class="roadmap-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="{{ url_for('home') }}">الرئيسية</a>
+                <i class="fas fa-chevron-left"></i>
+                <a href="{{ url_for('programming.index') }}">بوابة البرمجة</a>
+                <i class="fas fa-chevron-left"></i>
+                <span>خريطة التعلم</span>
+            </div>
+            
+            <div class="header-content">
+                <h1 class="page-title">
+                    <i class="fas fa-route"></i>
+                    خريطة التعلم التفصيلية
+                </h1>
+                <p class="page-subtitle">رحلتك الكاملة من المبتدئ إلى المحترف في عالم البرمجة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Progress Overview -->
+    <section class="progress-overview">
+        <div class="container">
+            <div class="progress-cards">
+                <div class="progress-card beginner">
+                    <div class="card-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>المبتدئ</h3>
+                        <div class="progress-info">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                            <span class="progress-text">85% مكتمل</span>
+                        </div>
+                        <p>4 من 5 دورات مكتملة</p>
+                    </div>
+                </div>
+                
+                <div class="progress-card intermediate">
+                    <div class="card-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>المتوسط</h3>
+                        <div class="progress-info">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 45%"></div>
+                            </div>
+                            <span class="progress-text">45% مكتمل</span>
+                        </div>
+                        <p>2 من 6 دورات مكتملة</p>
+                    </div>
+                </div>
+                
+                <div class="progress-card advanced">
+                    <div class="card-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>المتقدم</h3>
+                        <div class="progress-info">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 10%"></div>
+                            </div>
+                            <span class="progress-text">10% مكتمل</span>
+                        </div>
+                        <p>0 من 4 دورات مكتملة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Roadmap -->
+    <section class="detailed-roadmap">
+        <div class="container">
+            <!-- Beginner Level -->
+            <div class="level-section beginner-level">
+                <div class="level-header">
+                    <div class="level-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="level-info">
+                        <h2>المستوى المبتدئ</h2>
+                        <p>ابدأ رحلتك في عالم البرمجة مع الأساسيات</p>
+                        <div class="level-stats">
+                            <span><i class="fas fa-clock"></i> 40 ساعة</span>
+                            <span><i class="fas fa-book"></i> 5 دورات</span>
+                            <span><i class="fas fa-trophy"></i> 3 مشاريع</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="courses-timeline">
+                    <div class="course-node completed">
+                        <div class="node-connector"></div>
+                        <div class="node-content">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-icon">
+                                        <i class="fas fa-cat"></i>
+                                    </div>
+                                    <div class="course-status completed">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                </div>
+                                <div class="course-info">
+                                    <h3>مقدمة في البرمجة مع Scratch</h3>
+                                    <p>تعلم أساسيات البرمجة بطريقة بصرية وممتعة</p>
+                                    <div class="course-meta">
+                                        <span><i class="fas fa-clock"></i> 8 ساعات</span>
+                                        <span><i class="fas fa-signal"></i> سهل</span>
+                                    </div>
+                                    <div class="course-skills">
+                                        <span class="skill-tag">المنطق البرمجي</span>
+                                        <span class="skill-tag">الحلقات</span>
+                                        <span class="skill-tag">الشروط</span>
+                                    </div>
+                                </div>
+                                <div class="course-actions">
+                                    <button class="btn-completed">مكتمل</button>
+                                    <button class="btn-review">مراجعة</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-node completed">
+                        <div class="node-connector"></div>
+                        <div class="node-content">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-icon">
+                                        <i class="fas fa-code"></i>
+                                    </div>
+                                    <div class="course-status completed">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                </div>
+                                <div class="course-info">
+                                    <h3>أساسيات البرمجة النصية</h3>
+                                    <p>انتقل من البرمجة البصرية إلى كتابة الكود</p>
+                                    <div class="course-meta">
+                                        <span><i class="fas fa-clock"></i> 10 ساعات</span>
+                                        <span><i class="fas fa-signal"></i> سهل</span>
+                                    </div>
+                                    <div class="course-skills">
+                                        <span class="skill-tag">المتغيرات</span>
+                                        <span class="skill-tag">الدوال</span>
+                                        <span class="skill-tag">البيانات</span>
+                                    </div>
+                                </div>
+                                <div class="course-actions">
+                                    <button class="btn-completed">مكتمل</button>
+                                    <button class="btn-review">مراجعة</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-node current">
+                        <div class="node-connector"></div>
+                        <div class="node-content">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-icon">
+                                        <i class="fab fa-python"></i>
+                                    </div>
+                                    <div class="course-status current">
+                                        <i class="fas fa-play-circle"></i>
+                                    </div>
+                                </div>
+                                <div class="course-info">
+                                    <h3>مقدمة في Python</h3>
+                                    <p>تعلم أساسيات لغة Python الشائعة</p>
+                                    <div class="course-meta">
+                                        <span><i class="fas fa-clock"></i> 12 ساعات</span>
+                                        <span><i class="fas fa-signal"></i> متوسط</span>
+                                    </div>
+                                    <div class="course-skills">
+                                        <span class="skill-tag">Python</span>
+                                        <span class="skill-tag">القوائم</span>
+                                        <span class="skill-tag">القواميس</span>
+                                    </div>
+                                    <div class="course-progress">
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 60%"></div>
+                                        </div>
+                                        <span>60% مكتمل</span>
+                                    </div>
+                                </div>
+                                <div class="course-actions">
+                                    <button class="btn-continue">متابعة التعلم</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-node locked">
+                        <div class="node-connector"></div>
+                        <div class="node-content">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-icon">
+                                        <i class="fas fa-project-diagram"></i>
+                                    </div>
+                                    <div class="course-status locked">
+                                        <i class="fas fa-lock"></i>
+                                    </div>
+                                </div>
+                                <div class="course-info">
+                                    <h3>حل المشاكل البرمجية</h3>
+                                    <p>تطبيق ما تعلمته في مشاريع عملية</p>
+                                    <div class="course-meta">
+                                        <span><i class="fas fa-clock"></i> 8 ساعات</span>
+                                        <span><i class="fas fa-signal"></i> متوسط</span>
+                                    </div>
+                                    <div class="course-skills">
+                                        <span class="skill-tag">خوارزميات</span>
+                                        <span class="skill-tag">مشاريع</span>
+                                        <span class="skill-tag">تطبيق</span>
+                                    </div>
+                                </div>
+                                <div class="course-actions">
+                                    <button class="btn-locked">مغلق</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-node locked">
+                        <div class="node-connector"></div>
+                        <div class="node-content">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-icon">
+                                        <i class="fas fa-trophy"></i>
+                                    </div>
+                                    <div class="course-status locked">
+                                        <i class="fas fa-lock"></i>
+                                    </div>
+                                </div>
+                                <div class="course-info">
+                                    <h3>مشروع التخرج - المبتدئ</h3>
+                                    <p>اختبر مهاراتك في مشروع شامل</p>
+                                    <div class="course-meta">
+                                        <span><i class="fas fa-clock"></i> 2 ساعة</span>
+                                        <span><i class="fas fa-signal"></i> متوسط</span>
+                                    </div>
+                                    <div class="course-skills">
+                                        <span class="skill-tag">مشروع كامل</span>
+                                        <span class="skill-tag">تقييم</span>
+                                    </div>
+                                </div>
+                                <div class="course-actions">
+                                    <button class="btn-locked">مغلق</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Intermediate Level -->
+            <div class="level-section intermediate-level">
+                <div class="level-header">
+                    <div class="level-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <div class="level-info">
+                        <h2>المستوى المتوسط</h2>
+                        <p>طور مهاراتك وابدأ في بناء تطبيقات حقيقية</p>
+                        <div class="level-stats">
+                            <span><i class="fas fa-clock"></i> 80 ساعة</span>
+                            <span><i class="fas fa-book"></i> 6 دورات</span>
+                            <span><i class="fas fa-trophy"></i> 5 مشاريع</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="courses-timeline">
+                    <div class="course-node locked">
+                        <div class="node-connector"></div>
+                        <div class="node-content">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-icon">
+                                        <i class="fas fa-globe"></i>
+                                    </div>
+                                    <div class="course-status locked">
+                                        <i class="fas fa-lock"></i>
+                                    </div>
+                                </div>
+                                <div class="course-info">
+                                    <h3>تطوير المواقع - HTML & CSS</h3>
+                                    <p>تعلم بناء صفحات الويب الجميلة</p>
+                                    <div class="course-meta">
+                                        <span><i class="fas fa-clock"></i> 15 ساعة</span>
+                                        <span><i class="fas fa-signal"></i> متوسط</span>
+                                    </div>
+                                    <div class="course-skills">
+                                        <span class="skill-tag">HTML</span>
+                                        <span class="skill-tag">CSS</span>
+                                        <span class="skill-tag">تصميم</span>
+                                    </div>
+                                </div>
+                                <div class="course-actions">
+                                    <button class="btn-locked">مغلق</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-node locked">
+                        <div class="node-connector"></div>
+                        <div class="node-content">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-icon">
+                                        <i class="fab fa-js"></i>
+                                    </div>
+                                    <div class="course-status locked">
+                                        <i class="fas fa-lock"></i>
+                                    </div>
+                                </div>
+                                <div class="course-info">
+                                    <h3>JavaScript للمبتدئين</h3>
+                                    <p>أضف التفاعل لمواقعك</p>
+                                    <div class="course-meta">
+                                        <span><i class="fas fa-clock"></i> 18 ساعة</span>
+                                        <span><i class="fas fa-signal"></i> متوسط</span>
+                                    </div>
+                                    <div class="course-skills">
+                                        <span class="skill-tag">JavaScript</span>
+                                        <span class="skill-tag">DOM</span>
+                                        <span class="skill-tag">أحداث</span>
+                                    </div>
+                                </div>
+                                <div class="course-actions">
+                                    <button class="btn-locked">مغلق</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advanced Level -->
+            <div class="level-section advanced-level">
+                <div class="level-header">
+                    <div class="level-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="level-info">
+                        <h2>المستوى المتقدم</h2>
+                        <p>احترف البرمجة وابني تطبيقات معقدة</p>
+                        <div class="level-stats">
+                            <span><i class="fas fa-clock"></i> 120 ساعة</span>
+                            <span><i class="fas fa-book"></i> 4 دورات</span>
+                            <span><i class="fas fa-trophy"></i> 8 مشاريع</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="courses-timeline">
+                    <div class="course-node locked">
+                        <div class="node-connector"></div>
+                        <div class="node-content">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-icon">
+                                        <i class="fas fa-mobile-alt"></i>
+                                    </div>
+                                    <div class="course-status locked">
+                                        <i class="fas fa-lock"></i>
+                                    </div>
+                                </div>
+                                <div class="course-info">
+                                    <h3>تطوير التطبيقات المحمولة</h3>
+                                    <p>ابني تطبيقات للهواتف الذكية</p>
+                                    <div class="course-meta">
+                                        <span><i class="fas fa-clock"></i> 40 ساعة</span>
+                                        <span class="difficulty hard"><i class="fas fa-signal"></i> صعب</span>
+                                    </div>
+                                    <div class="course-skills">
+                                        <span class="skill-tag">Flutter</span>
+                                        <span class="skill-tag">Dart</span>
+                                        <span class="skill-tag">تطبيقات</span>
+                                    </div>
+                                </div>
+                                <div class="course-actions">
+                                    <button class="btn-locked">مغلق</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Tips -->
+    <section class="learning-tips">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-lightbulb"></i>
+                نصائح للتعلم الفعال
+            </h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>التعلم المنتظم</h3>
+                    <p>خصص وقتاً يومياً للتعلم، حتى لو كان 30 دقيقة فقط</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>التطبيق العملي</h3>
+                    <p>اكتب الكود بنفسك ولا تكتفِ بالمشاهدة فقط</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>التعلم الجماعي</h3>
+                    <p>انضم للمجتمع وشارك في المناقشات</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>بناء المشاريع</h3>
+                    <p>طبق ما تعلمته في مشاريع شخصية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<style>
+.roadmap-container {
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+.roadmap-header {
+    background: linear-gradient(135deg, #0066ff, #004db3);
+    color: white;
+    padding: 2rem 0;
+}
+
+.breadcrumb {
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+}
+
+.breadcrumb a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: white;
+}
+
+.breadcrumb i {
+    margin: 0 0.5rem;
+    font-size: 0.8rem;
+}
+
+.header-content {
+    text-align: center;
+}
+
+.page-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.page-subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.progress-overview {
+    padding: 3rem 0;
+    background: white;
+}
+
+.progress-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.progress-card {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid;
+    transition: all 0.3s ease;
+}
+
+.progress-card.beginner {
+    border-left-color: #4caf50;
+}
+
+.progress-card.intermediate {
+    border-left-color: #ff9800;
+}
+
+.progress-card.advanced {
+    border-left-color: #f44336;
+}
+
+.progress-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.progress-card.beginner .card-icon {
+    color: #4caf50;
+}
+
+.progress-card.intermediate .card-icon {
+    color: #ff9800;
+}
+
+.progress-card.advanced .card-icon {
+    color: #f44336;
+}
+
+.progress-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 8px;
+    background: #f0f0f0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.progress-card.beginner .progress-fill {
+    background: linear-gradient(90deg, #4caf50, #66bb6a);
+}
+
+.progress-card.intermediate .progress-fill {
+    background: linear-gradient(90deg, #ff9800, #ffb74d);
+}
+
+.progress-card.advanced .progress-fill {
+    background: linear-gradient(90deg, #f44336, #ef5350);
+}
+
+.progress-text {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.detailed-roadmap {
+    padding: 3rem 0;
+}
+
+.level-section {
+    margin-bottom: 4rem;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.level-header {
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.beginner-level .level-header {
+    background: linear-gradient(135deg, #e8f5e8, #f1f8e9);
+}
+
+.intermediate-level .level-header {
+    background: linear-gradient(135deg, #fff3e0, #fef7e0);
+}
+
+.advanced-level .level-header {
+    background: linear-gradient(135deg, #ffebee, #fce4ec);
+}
+
+.level-icon {
+    font-size: 3rem;
+}
+
+.beginner-level .level-icon {
+    color: #4caf50;
+}
+
+.intermediate-level .level-icon {
+    color: #ff9800;
+}
+
+.advanced-level .level-icon {
+    color: #f44336;
+}
+
+.level-info h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.level-stats {
+    display: flex;
+    gap: 2rem;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.courses-timeline {
+    padding: 2rem;
+}
+
+.course-node {
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.course-node:not(:last-child) .node-connector::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 2rem;
+    background: #e0e0e0;
+}
+
+.course-node.completed .node-connector::after {
+    background: #4caf50;
+}
+
+.course-node.current .node-connector::after {
+    background: linear-gradient(to bottom, #0066ff, #e0e0e0);
+}
+
+.course-card {
+    background: white;
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.course-node.completed .course-card {
+    border-color: #4caf50;
+}
+
+.course-node.current .course-card {
+    border-color: #0066ff;
+    box-shadow: 0 10px 30px rgba(0, 102, 255, 0.2);
+}
+
+.course-node.locked .course-card {
+    opacity: 0.6;
+}
+
+.course-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.course-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.course-icon {
+    font-size: 2.5rem;
+    color: #0066ff;
+}
+
+.course-status {
+    font-size: 1.5rem;
+}
+
+.course-status.completed {
+    color: #4caf50;
+}
+
+.course-status.current {
+    color: #0066ff;
+}
+
+.course-status.locked {
+    color: #9e9e9e;
+}
+
+.course-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.course-meta {
+    display: flex;
+    gap: 1rem;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.difficulty.hard {
+    color: #f44336;
+}
+
+.course-skills {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin: 1rem 0;
+}
+
+.skill-tag {
+    background: #e3f2fd;
+    color: #0066ff;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.course-progress {
+    margin: 1rem 0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.course-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.btn-completed {
+    background: #4caf50;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-review {
+    background: white;
+    color: #4caf50;
+    border: 2px solid #4caf50;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-continue {
+    background: #0066ff;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-locked {
+    background: #9e9e9e;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    cursor: not-allowed;
+    font-weight: 600;
+}
+
+.learning-tips {
+    padding: 3rem 0;
+    background: white;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.tip-card {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.tip-card:hover {
+    transform: translateY(-5px);
+    border-color: #0066ff;
+    box-shadow: 0 10px 30px rgba(0, 102, 255, 0.1);
+}
+
+.tip-icon {
+    font-size: 2.5rem;
+    color: #0066ff;
+    margin-bottom: 1rem;
+}
+
+.tip-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.tip-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .page-title {
+        font-size: 2rem;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .level-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .level-stats {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .course-actions {
+        flex-direction: column;
+    }
+    
+    .course-meta {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+</style>
+{% endblock %}
